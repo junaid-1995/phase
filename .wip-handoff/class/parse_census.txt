@@ -1,0 +1,3 @@
+dispense justice :: ConditionInstead :: Sacrifice :: {"type":"Typed","type_filters":["Creature"],"controller":"ParentTargetController","properties":[{"type":"Attacking"}]}
+stitch together :: ConditionInstead :: ChangeZone :: {"type":"And","filters":[{"type":"ParentTarget"},{"type":"Typed","type_filters":[],"controller":null,"properties":[{"type":"InZone","zone":"Graveyard"},{"type":
+to the slaughter :: ConditionInstead :: Sacrifice :: {"type":"Typed","type_filters":["Creature"],"controller":"ParentTargetController","properties":[]}

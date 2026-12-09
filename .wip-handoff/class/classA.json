@@ -1,0 +1,3320 @@
+{
+  "version": "5.3.0+20261129",
+  "regex": "\\btarget [^.]*\\.\\s*([^.—]*— )?(If [^,.]*, )?[^.]*(\\bthat (card|player|creature|permanent|artifact|land|spell|opponent)\\b[^.]*\\binstead\\b|\\binstead\\b[^.]*\\bthat (card|player|creature|permanent|artifact|land|spell|opponent)\\b)",
+  "keyword": "",
+  "add": [],
+  "drop": [],
+  "count": 213,
+  "cards": [
+    "Aerith, Last Ancient",
+    "Agate Assault",
+    "Ana Sanctuary",
+    "Anafenza, the Foremost",
+    "Anoint with Affliction",
+    "Anticognition",
+    "Arcane Heist",
+    "Assert Authority",
+    "Astroquarium",
+    "Bane's Contingency",
+    "Betrayer's Bargain",
+    "Bleed Dry",
+    "Blitz of the Thunder-Raptor",
+    "Bog Down",
+    "Bot Bashing Time",
+    "Bouncer's Beatdown",
+    "Bring Low",
+    "Bring the Ending",
+    "Brutal Expulsion",
+    "Burn the Accursed",
+    "Burning Hands",
+    "Candy Grapple",
+    "Careful Consideration",
+    "Chandra, Acolyte of Flame",
+    "Chandra, Flame's Catalyst",
+    "Cinder Strike",
+    "Colossal Growth",
+    "Combustion Technique",
+    "Consign to Dream",
+    "Court of Ardenvale",
+    "Crown of Empires",
+    "Cut Propulsion",
+    "Daring Waverider",
+    "Dazzling Denial",
+    "Defabricate",
+    "Deluxe Dragster",
+    "Deny Existence",
+    "Deny the Divine",
+    "Desertion",
+    "Desperate Futurescribe",
+    "Devious Cover-Up",
+    "Devour Intellect",
+    "Dispelling Exhale",
+    "Dispense Justice",
+    "Dissipate",
+    "Divine Smite",
+    "Doctor Jane Foster",
+    "Dragon's Fire",
+    "Dreadhorde Arcanist",
+    "Efreet Flamepainter",
+    "Eject the Warp Core",
+    "Elder Cathar",
+    "Elspeth's Smite",
+    "Emeria Shepherd",
+    "Emet-Selch of the Third Seat",
+    "Essence Burn",
+    "Ether Well",
+    "Evil's Thrall",
+    "Exhibition Tidecaller",
+    "Expel from Orazca",
+    "Explosive Growth",
+    "Faerie Trickery",
+    "Fanged Flames",
+    "Fatal Push",
+    "Faunsbane Troll",
+    "Feed the Flames",
+    "Festering Newt",
+    "Fiery Annihilation",
+    "Final Flourish",
+    "Firebending Lesson",
+    "Flame Spill",
+    "Flame-Blessed Bolt",
+    "Flaming Gambit",
+    "For the Family",
+    "Force of Negation",
+    "Galvanize",
+    "Gandalf's Sanction",
+    "Genemorph Imago",
+    "Gideon's Triumph",
+    "Gnashing of Teeth",
+    "Goblin Dark-Dwellers",
+    "Grey Knight Paragon",
+    "Groundswell",
+    "Gruesome Discovery",
+    "Halo Forager",
+    "Haunting Hymn",
+    "Helicarrier Strike",
+    "Helmut Zemo, Mastermind",
+    "Hexgold Slash",
+    "Hinder",
+    "Horribly Awry",
+    "Horror of Horrors",
+    "Huatli's Spurring",
+    "Hunger of the Howlpack",
+    "Hypnotic Cloud",
+    "Impulsivity",
+    "Increasing Confusion",
+    "Increasing Savagery",
+    "Increasing Vengeance",
+    "Isareth the Awakener",
+    "Jace, Vryn's Prodigy // Jace, Telepath Unbound",
+    "Jeska, Thrice Reborn",
+    "Join the Dead",
+    "Kamahl's Sledge",
+    "Karai, Future of the Foot",
+    "Kellan's Lightblades",
+    "Khaaaaaaaaaaaannn!",
+    "Kheru Spellsnatcher",
+    "Lapse of Certainty",
+    "Lava Coil",
+    "Lightning Dart",
+    "Liquify",
+    "Lofty Denial",
+    "Magma Spray",
+    "Mavinda, Students' Advocate",
+    "Mawloc",
+    "Megatron, Tyrant // Megatron, Destructive Force",
+    "Memory Lapse",
+    "Meticulous Excavation",
+    "Might Beyond Reason",
+    "Might of Murasa",
+    "Might of Old Krosa",
+    "Mirran Mettle",
+    "Mirror Universe Intrusion",
+    "Mythos of Illuna",
+    "Necra Sanctuary",
+    "Necrotic Wound",
+    "Nine-Ringed Bo",
+    "No Escape",
+    "No More Lies",
+    "Ob Nixilis's Cruelty",
+    "Obliterating Bolt",
+    "Ogre Battlecaster",
+    "Olivia's Midnight Ambush",
+    "Orim's Touch",
+    "Overload",
+    "Pigment Storm",
+    "Pinecone Strike",
+    "Pir, Imaginative Rascal",
+    "Planetary Bombardment",
+    "Porcelain Zealot",
+    "Prohibit",
+    "Puncturing Blow",
+    "Purifying Dragon",
+    "Quicksilver Elemental",
+    "Quistis Trepe",
+    "Ram Through",
+    "Rancid Earth",
+    "Ravenous Tyrannosaurus",
+    "Ray of Enfeeblement",
+    "Reduce to Ashes",
+    "Regenerate",
+    "Reject",
+    "Remand",
+    "Rest for the Weary",
+    "Rona's Vortex",
+    "Runo Stromkirk // Krothuss, Lord of the Deep",
+    "Sadistic Sacrament",
+    "Scorching Dragonfire",
+    "Scorchmark",
+    "Scythecat Cub",
+    "Searing Blaze",
+    "Secret of Bloodbending",
+    "Seifer Almasy",
+    "Shepherd of the Clouds",
+    "Silumgar's Scorn",
+    "Sins of the Past",
+    "Sorcerous Squall",
+    "Sparks Ablaze",
+    "Spell Crumple",
+    "Spell Shrivel",
+    "Spelljack",
+    "Steer Clear",
+    "Stitch Together",
+    "Stomped by the Foot",
+    "Stonesplitter Bolt",
+    "Stubborn Denial",
+    "Suplex",
+    "Sweep Away",
+    "Syncopate",
+    "Tezzeret's Simulacrum",
+    "That's Rough Buddy",
+    "The Dawning Archaic",
+    "The Destined White Mage",
+    "To the Slaughter",
+    "Tomb Hex",
+    "Torch the Tower",
+    "Torrential Gearhulk",
+    "Toshiro Umezawa",
+    "Toxic Stench",
+    "Tragic Banshee",
+    "Tragic Fall",
+    "Tragic Slip",
+    "Tragic Trajectory",
+    "Transcendent Dragon",
+    "Urdnan, Dromoka Warrior",
+    "Vayne's Treachery",
+    "Vengeance Mission",
+    "Vicious Offering",
+    "Victor Timely, Wily Tycoon",
+    "Vohar, Vodalian Desecrator",
+    "Void Shatter",
+    "Wakandan Royal Guard",
+    "We Say Thee Nay!",
+    "Welcome to the Fold",
+    "Whippoorwill",
+    "Whirlpool Whelm",
+    "Whispers of Emrakul",
+    "Wilt in the Heat",
+    "Wishing Well",
+    "Wrexial, the Risen Deep",
+    "Zuko's Conviction",
+    "Éowyn, Lady of Rohan"
+  ],
+  "masked_only": [],
+  "rejected_add": [],
+  "rejected_drop": [],
+  "keyword_missing": [],
+  "rulings": [
+    {
+      "text": "If a spell's kicker cost was paid, the spell is \"kicked.\"",
+      "cards": [
+        "Bog Down",
+        "Colossal Growth",
+        "Eject the Warp Core",
+        "Explosive Growth",
+        "Final Flourish",
+        "Firebending Lesson",
+        "Hypnotic Cloud",
+        "Might of Murasa",
+        "Mirror Universe Intrusion",
+        "Orim's Touch",
+        "Overload",
+        "Prohibit",
+        "Rona's Vortex",
+        "Sadistic Sacrament",
+        "Stomped by the Foot",
+        "Vayne's Treachery",
+        "Vicious Offering"
+      ]
+    },
+    {
+      "text": "The kicker ability doesn't let you pay a kicker cost more than once.",
+      "cards": [
+        "Bog Down",
+        "Colossal Growth",
+        "Eject the Warp Core",
+        "Explosive Growth",
+        "Final Flourish",
+        "Firebending Lesson",
+        "Hypnotic Cloud",
+        "Might of Murasa",
+        "Mirror Universe Intrusion",
+        "Orim's Touch",
+        "Overload",
+        "Prohibit",
+        "Rona's Vortex",
+        "Sadistic Sacrament",
+        "Stomped by the Foot",
+        "Vayne's Treachery",
+        "Vicious Offering"
+      ]
+    },
+    {
+      "text": "To determine a spell's total cost, start with the mana cost (or an alternative cost if another card's effect allows you to pay one instead), add any cost increases (such as kicker), then apply any cost reductions. The spell's mana value remains unchanged, no matter what the total cost to cast it was.",
+      "cards": [
+        "Bog Down",
+        "Colossal Growth",
+        "Eject the Warp Core",
+        "Explosive Growth",
+        "Final Flourish",
+        "Firebending Lesson",
+        "Hypnotic Cloud",
+        "Might of Murasa",
+        "Orim's Touch",
+        "Overload",
+        "Prohibit",
+        "Rona's Vortex",
+        "Sadistic Sacrament",
+        "Stomped by the Foot",
+        "Vayne's Treachery",
+        "Vicious Offering"
+      ]
+    },
+    {
+      "text": "If you copy a kicked spell on the stack, the copy is also kicked. If the copied spell is a permanent spell, the token the copy of that spell becomes when it enters is also kicked.",
+      "cards": [
+        "Bog Down",
+        "Colossal Growth",
+        "Explosive Growth",
+        "Final Flourish",
+        "Hypnotic Cloud",
+        "Might of Murasa",
+        "Orim's Touch",
+        "Overload",
+        "Prohibit",
+        "Rona's Vortex",
+        "Sadistic Sacrament",
+        "Stomped by the Foot",
+        "Vayne's Treachery",
+        "Vicious Offering"
+      ]
+    },
+    {
+      "text": "If a card or token enters as a copy of a permanent, the new permanent isn't kicked, even if the original was.",
+      "cards": [
+        "Bog Down",
+        "Colossal Growth",
+        "Explosive Growth",
+        "Final Flourish",
+        "Hypnotic Cloud",
+        "Might of Murasa",
+        "Orim's Touch",
+        "Overload",
+        "Prohibit",
+        "Rona's Vortex",
+        "Sadistic Sacrament",
+        "Vayne's Treachery",
+        "Vicious Offering"
+      ]
+    },
+    {
+      "text": "If you put a permanent with a kicker ability onto the battlefield without casting it, you can't kick it.",
+      "cards": [
+        "Bog Down",
+        "Colossal Growth",
+        "Explosive Growth",
+        "Final Flourish",
+        "Hypnotic Cloud",
+        "Might of Murasa",
+        "Orim's Touch",
+        "Overload",
+        "Prohibit",
+        "Rona's Vortex",
+        "Sadistic Sacrament",
+        "Vayne's Treachery",
+        "Vicious Offering"
+      ]
+    },
+    {
+      "text": "A spell cast using flashback will always be exiled afterward, whether it resolves, is countered, or leaves the stack in some other way.",
+      "cards": [
+        "Flaming Gambit",
+        "Increasing Confusion",
+        "Increasing Savagery",
+        "Increasing Vengeance"
+      ]
+    },
+    {
+      "text": "Devoid works in all zones, not just on the battlefield.",
+      "cards": [
+        "Brutal Expulsion",
+        "Fanged Flames",
+        "Horribly Awry",
+        "Spell Shrivel"
+      ]
+    },
+    {
+      "text": "Having more than one land enter the battlefield under your control this turn provides no additional benefit.",
+      "cards": [
+        "Groundswell",
+        "Rest for the Weary",
+        "Searing Blaze",
+        "Tomb Hex"
+      ]
+    },
+    {
+      "text": "If a card with flashback is put into your graveyard during your turn, you can cast it if it's legal to do so before any other player can take any actions.",
+      "cards": [
+        "Flaming Gambit",
+        "Increasing Confusion",
+        "Increasing Savagery",
+        "Increasing Vengeance"
+      ]
+    },
+    {
+      "text": "If the card has {X} in its mana cost, you must choose 0 as the value of X when casting it without paying its mana cost.",
+      "cards": [
+        "Dreadhorde Arcanist",
+        "Efreet Flamepainter",
+        "Halo Forager",
+        "Torrential Gearhulk"
+      ]
+    },
+    {
+      "text": "Once the spell resolves, having a land enter under your control provides no further benefit.",
+      "cards": [
+        "Groundswell",
+        "Rest for the Weary",
+        "Searing Blaze",
+        "Tomb Hex"
+      ]
+    },
+    {
+      "text": "The effect of this spell's landfall ability replaces its normal effect. If you had a land enter under your control this turn, only the landfall-based effect happens.",
+      "cards": [
+        "Groundswell",
+        "Rest for the Weary",
+        "Searing Blaze",
+        "Tomb Hex"
+      ]
+    },
+    {
+      "text": "The landfall ability checks for an action that has happened in the past. It doesn't matter if a land that entered the battlefield under your control previously in the turn is still on the battlefield, is still under your control, or is still a land.",
+      "cards": [
+        "Groundswell",
+        "Rest for the Weary",
+        "Searing Blaze",
+        "Tomb Hex"
+      ]
+    },
+    {
+      "text": "To determine the total cost of a spell, start with the mana cost or alternative cost (such as a flashback cost) you're paying, add any cost increases, then apply any cost reductions. The mana value of the spell is determined only by its mana cost, no matter what the total cost to cast the spell was.",
+      "cards": [
+        "Flaming Gambit",
+        "Increasing Confusion",
+        "Increasing Savagery",
+        "Increasing Vengeance"
+      ]
+    },
+    {
+      "text": "Whether you had a land enter the battlefield under your control this turn is checked as this spell resolves, not as you cast it.",
+      "cards": [
+        "Groundswell",
+        "Rest for the Weary",
+        "Searing Blaze",
+        "Tomb Hex"
+      ]
+    },
+    {
+      "text": "You can cast a spell using flashback even if it was somehow put into your graveyard without having been cast.",
+      "cards": [
+        "Flaming Gambit",
+        "Increasing Confusion",
+        "Increasing Savagery",
+        "Increasing Vengeance"
+      ]
+    },
+    {
+      "text": "You must still follow any timing restrictions and permissions, including those based on the card's type. For instance, you can cast a sorcery using flashback only when you could normally cast a sorcery.",
+      "cards": [
+        "Flaming Gambit",
+        "Increasing Confusion",
+        "Increasing Savagery",
+        "Increasing Vengeance"
+      ]
+    },
+    {
+      "text": "\"Flashback [cost]\" means \"You may cast this card from your graveyard by paying [cost] rather than paying its mana cost\" and \"If the flashback cost was paid, exile this card instead of putting it anywhere else any time it would leave the stack.\"",
+      "cards": [
+        "Flaming Gambit",
+        "Increasing Confusion",
+        "Increasing Savagery"
+      ]
+    },
+    {
+      "text": "Cards with devoid use frames that are variations of the transparent frame traditionally used for Eldrazi. The top part of the card features some color over a background based on the texture of the hedrons that once imprisoned the Eldrazi. This coloration is intended to aid deckbuilding and game play.",
+      "cards": [
+        "Brutal Expulsion",
+        "Horribly Awry",
+        "Spell Shrivel"
+      ]
+    },
+    {
+      "text": "If a spell has {X} in its mana cost, you must choose 0 as the value of X when casting it without paying its mana cost.",
+      "cards": [
+        "Chandra, Flame's Catalyst",
+        "Daring Waverider",
+        "Transcendent Dragon"
+      ]
+    },
+    {
+      "text": "If the spell you cast has {X} in its mana cost, you must choose 0 as the value of X when casting it without paying its mana cost.",
+      "cards": [
+        "Arcane Heist",
+        "Impulsivity",
+        "Wishing Well"
+      ]
+    },
+    {
+      "text": "If you copy a kicked spell on the stack, the copy is also kicked.",
+      "cards": [
+        "Eject the Warp Core",
+        "Firebending Lesson",
+        "Mirror Universe Intrusion"
+      ]
+    },
+    {
+      "text": "A card with devoid is just colorless. It's not colorless and the colors of mana in its mana cost.",
+      "cards": [
+        "Fanged Flames",
+        "Horribly Awry"
+      ]
+    },
+    {
+      "text": "A card with devoid is just colorless. It’s not colorless and the colors of mana in its mana cost.",
+      "cards": [
+        "Brutal Expulsion",
+        "Spell Shrivel"
+      ]
+    },
+    {
+      "text": "A landfall ability doesn't trigger if a permanent already on the battlefield becomes a land.",
+      "cards": [
+        "Emeria Shepherd",
+        "Scythecat Cub"
+      ]
+    },
+    {
+      "text": "A landfall ability triggers whenever a land you control enters for any reason. It triggers whenever you play a land, as well as whenever a spell or ability puts a land onto the battlefield under your control.",
+      "cards": [
+        "Emeria Shepherd",
+        "Scythecat Cub"
+      ]
+    },
+    {
+      "text": "An effect that checks whether you control your commander is satisfied if you control one or both of your two commanders.",
+      "cards": [
+        "Jeska, Thrice Reborn",
+        "Pir, Imaginative Rascal"
+      ]
+    },
+    {
+      "text": "Bargain means \"As an additional cost to cast this spell, you may sacrifice an artifact, enchantment, or token.\"",
+      "cards": [
+        "Kellan's Lightblades",
+        "Torch the Tower"
+      ]
+    },
+    {
+      "text": "Bargain means “As an additional cost to cast this spell, you may sacrifice an artifact, enchantment, or token.”",
+      "cards": [
+        "Candy Grapple",
+        "Stonesplitter Bolt"
+      ]
+    },
+    {
+      "text": "Bargain represents an optional additional cost. A spell cast with that additional cost paid is \"bargained.\"",
+      "cards": [
+        "Kellan's Lightblades",
+        "Torch the Tower"
+      ]
+    },
+    {
+      "text": "Bargain represents an optional additional cost. A spell cast with that additional cost paid is “bargained.”",
+      "cards": [
+        "Candy Grapple",
+        "Stonesplitter Bolt"
+      ]
+    },
+    {
+      "text": "Because you consider only the characteristics of a double-faced card's front face while it's not on the battlefield, the types of its back face won't be counted for delirium.",
+      "cards": [
+        "Might Beyond Reason",
+        "To the Slaughter"
+      ]
+    },
+    {
+      "text": "Excess damage caused by a spell or ability is similar to how combat damage from a creature with trample is handled. Start with the amount of damage being dealt to the creature and determine what is “lethal.” This is the creature’s toughness minus the amount of damage that it already has marked on it, but ignoring any replacement or prevention effects that will modify this damage. Also ignore whether the creature has an ability such as indestructible that will result in it not being destroyed by this damage.",
+      "cards": [
+        "Flame Spill",
+        "Ram Through"
+      ]
+    },
+    {
+      "text": "If a card loses devoid, it will still be colorless. This is because effects that change an object's color (like the one created by devoid) are considered before the object loses devoid.",
+      "cards": [
+        "Fanged Flames",
+        "Horribly Awry"
+      ]
+    },
+    {
+      "text": "If a card loses devoid, it will still be colorless. This is because effects that change an object’s color (like the one created by devoid) are considered before the object loses devoid.",
+      "cards": [
+        "Brutal Expulsion",
+        "Spell Shrivel"
+      ]
+    },
+    {
+      "text": "If an instant or sorcery card you cast this way is countered, it will be exiled.",
+      "cards": [
+        "Daring Waverider",
+        "Goblin Dark-Dwellers"
+      ]
+    },
+    {
+      "text": "If you cast a card \"without paying its mana cost,\" you can't pay any alternative costs. You can, however, pay additional costs. If the card has any mandatory additional costs, those must be paid to cast the card.",
+      "cards": [
+        "Deluxe Dragster",
+        "Halo Forager"
+      ]
+    },
+    {
+      "text": "If you copy a bargained spell, the copy is also bargained. If a card or token enters the battlefield as a copy of a permanent that's already on the battlefield, the new permanent isn't bargained, even if the original was.",
+      "cards": [
+        "Kellan's Lightblades",
+        "Torch the Tower"
+      ]
+    },
+    {
+      "text": "If you copy a bargained spell, the copy is also bargained. If a card or token enters the battlefield as a copy of a permanent that’s already on the battlefield, the new permanent isn’t bargained, even if the original was.",
+      "cards": [
+        "Candy Grapple",
+        "Stonesplitter Bolt"
+      ]
+    },
+    {
+      "text": "In some rare cases, you can have a token or a copy of a spell in your graveyard at the moment that an object's delirium ability counts the card types among cards in your graveyard, before that token or copy ceases to exist. Because tokens and copies of spells are not cards, even if they are copies of cards, their types will never be counted.",
+      "cards": [
+        "Might Beyond Reason",
+        "To the Slaughter"
+      ]
+    },
+    {
+      "text": "Other cards and abilities can give a card with devoid color. If that happens, it’s just the new color, not that color and colorless.",
+      "cards": [
+        "Brutal Expulsion",
+        "Spell Shrivel"
+      ]
+    },
+    {
+      "text": "Some delirium abilities that appear on instants and sorceries use the word \"instead.\" These spells have an upgraded effect when they resolve if there are four or more card types among cards in your graveyard. They check that number only while they're resolving and don't count themselves, since they aren't in your graveyard yet. You only get the upgraded effect, not both effects.",
+      "cards": [
+        "Might Beyond Reason",
+        "To the Slaughter"
+      ]
+    },
+    {
+      "text": "Some instant and sorcery spells require additional targets if they're bargained. You ignore those targeting requirements if those spells aren't bargained, and you can't bargain those spells unless you can choose the appropriate targets. On the other hand, you can bargain a permanent spell even if you won't be able to choose targets for an enters-the-battlefield ability of that permanent once the spell resolves.",
+      "cards": [
+        "Kellan's Lightblades",
+        "Torch the Tower"
+      ]
+    },
+    {
+      "text": "Some instant and sorcery spells require additional targets if they’re bargained. You ignore those targeting requirements if those spells aren’t bargained, and you can’t bargain those spells unless you can choose the appropriate targets. On the other hand, you can bargain a permanent spell even if you won’t be able to choose targets for an enters-the-battlefield ability of that permanent once the spell resolves.",
+      "cards": [
+        "Candy Grapple",
+        "Stonesplitter Bolt"
+      ]
+    },
+    {
+      "text": "The card types in Magic are artifact, battle, creature, enchantment, instant, kindred, land, planeswalker, and sorcery. Supertypes (such as legendary and basic) and subtypes (such as Human and Equipment) are not counted.",
+      "cards": [
+        "Might Beyond Reason",
+        "To the Slaughter"
+      ]
+    },
+    {
+      "text": "The number of card types matters, not the number of cards. For example, Wicker Witch (an artifact creature) along with Catalog (an instant) and Chaplain's Blessing (a sorcery) will enable delirium.",
+      "cards": [
+        "Might Beyond Reason",
+        "To the Slaughter"
+      ]
+    },
+    {
+      "text": "Whenever a land you control enters, each landfall ability of the permanents you control will trigger. You can put them   on the stack in any order. The last ability you put on the stack will be the first one to resolve (As a result, you can have those abilities resolve in the order of your choosing.).",
+      "cards": [
+        "Emeria Shepherd",
+        "Scythecat Cub"
+      ]
+    },
+    {
+      "text": "You may sacrifice only one artifact, enchantment, or token to pay a spell's bargain cost.",
+      "cards": [
+        "Kellan's Lightblades",
+        "Torch the Tower"
+      ]
+    },
+    {
+      "text": "You may sacrifice only one artifact, enchantment, or token to pay a spell’s bargain cost.",
+      "cards": [
+        "Candy Grapple",
+        "Stonesplitter Bolt"
+      ]
+    },
+    {
+      "text": "\"Living metal\" means \"As long as it's your turn, this permanent is an artifact creature in addition to its other types.\"",
+      "cards": [
+        "Megatron, Tyrant // Megatron, Destructive Force"
+      ]
+    },
+    {
+      "text": "\"More Than Meets the Eye [cost]\" means \"You may cast this card converted by paying [cost] rather than its mana cost.\" It functions in any zone from which the spell can be cast.",
+      "cards": [
+        "Megatron, Tyrant // Megatron, Destructive Force"
+      ]
+    },
+    {
+      "text": "\"Partner with [name]\" represents two abilities. The first is a triggered ability: \"When this permanent enters the battlefield, target player may search their library for a card named [name], reveal it, put it into their hand, then shuffle their library.\"",
+      "cards": [
+        "Pir, Imaginative Rascal"
+      ]
+    },
+    {
+      "text": "\"Waterbend [cost]\" means \"Pay [cost]. For each generic mana in that cost, you may tap an untapped artifact or creature you control rather than pay that mana.\"",
+      "cards": [
+        "Secret of Bloodbending"
+      ]
+    },
+    {
+      "text": "A \"commander you control\" means a permanent on the battlefield that is a commander and is under your control. It can be your commander or one owned by another player. It doesn't refer to your commander in any other zone. Notably, if a player uses Bane's Contingency to counter a spell that would counter their commander, they do not scry or draw a card.",
+      "cards": [
+        "Bane's Contingency"
+      ]
+    },
+    {
+      "text": "A \"nonland permanent card\" is an artifact, creature, enchantment, or planeswalker card.",
+      "cards": [
+        "Emeria Shepherd"
+      ]
+    },
+    {
+      "text": "A Dragon card is a card with the creature type Dragon in its type line. Similarly, a creature on the battlefield is a Dragon if it has the Dragon creature type. A card that has \"Dragon\" in the name (such as Dragon's Fire) isn't a Dragon card unless it also has the Dragon creature type.",
+      "cards": [
+        "Dragon's Fire"
+      ]
+    },
+    {
+      "text": "A Magic Origins planeswalker that enters the battlefield because of the ability of its front face will enter with loyalty counters as normal.",
+      "cards": [
+        "Jace, Vryn's Prodigy // Jace, Telepath Unbound"
+      ]
+    },
+    {
+      "text": "A card with madness that's discarded counts as having been discarded even though it's put into exile rather than a graveyard. If it was discarded to pay a cost, that cost is still paid. Abilities that trigger when a card is discarded will still trigger.",
+      "cards": [
+        "Welcome to the Fold"
+      ]
+    },
+    {
+      "text": "A creature attacks alone if it's the only creature declared as an attacker during the declare attackers step (including creatures controlled by your teammates, if applicable). For example, Seifer Almasy's first ability won't trigger if you attack with multiple creatures and all but one of them are removed from combat. Similarly, creatures that enter the battlefield attacking later in combat won't be considered when determining whether or not a creature attacked alone.",
+      "cards": [
+        "Seifer Almasy"
+      ]
+    },
+    {
+      "text": "A creature or planeswalker dealt damage this way will be exiled instead of dying if it dies for any reason later in the turn, even if it initially survived the 2 damage.",
+      "cards": [
+        "Flame-Blessed Bolt"
+      ]
+    },
+    {
+      "text": "A creature or planeswalker spell that can’t be countered is a legal target for No Escape. The spell won’t be countered when No Escape resolves, but you’ll still scry 1.",
+      "cards": [
+        "No Escape"
+      ]
+    },
+    {
+      "text": "A creature that attacked and was removed from combat (such as by Spires of Orazca) still attacked, so it can be sacrificed.",
+      "cards": [
+        "Gideon's Triumph"
+      ]
+    },
+    {
+      "text": "A creature that was put onto the battlefield attacking didn’t attack, so it can’t be sacrificed.",
+      "cards": [
+        "Gideon's Triumph"
+      ]
+    },
+    {
+      "text": "A creature with ravenous gets its counters as it enters the battlefield. It doesn't enter the battlefield first and then get its counters. Any triggered ability that looks for a creature with a certain power or toughness entering the battlefield will see the counters when it checks to see if it should trigger.",
+      "cards": [
+        "Mawloc"
+      ]
+    },
+    {
+      "text": "A double-faced card enters the battlefield with its front face up by default, unless a spell or ability instructs you to put it onto the battlefield transformed, in which case it enters with its back face up.",
+      "cards": [
+        "Jace, Vryn's Prodigy // Jace, Telepath Unbound"
+      ]
+    },
+    {
+      "text": "A permanent can have multiple Roles attached to it if each one is controlled by a different player.",
+      "cards": [
+        "Faunsbane Troll"
+      ]
+    },
+    {
+      "text": "A permanent card is an artifact, battle, creature, enchantment, land, or planeswalker card.",
+      "cards": [
+        "Shepherd of the Clouds"
+      ]
+    },
+    {
+      "text": "A permanent is any object on the battlefield, including tokens and lands. Spells and emblems aren’t permanents.",
+      "cards": [
+        "Expel from Orazca"
+      ]
+    },
+    {
+      "text": "A permanent that turns face up or face down changes characteristics but is otherwise the same permanent. Spells and abilities that were targeting that permanent, as well as Auras and Equipment that were attached to the permanent, aren't affected.",
+      "cards": [
+        "Kheru Spellsnatcher"
+      ]
+    },
+    {
+      "text": "A spell cast for its madness cost is put onto the stack like any other spell. It can be countered, copied, and so on. As it resolves, it's put onto the battlefield if it's a permanent card or into its owner's graveyard if it's an instant or sorcery card.",
+      "cards": [
+        "Welcome to the Fold"
+      ]
+    },
+    {
+      "text": "A spell cast this way enters the battlefield with its back face up.",
+      "cards": [
+        "Megatron, Tyrant // Megatron, Destructive Force"
+      ]
+    },
+    {
+      "text": "A spell that can't be countered is a legal target for Devious Cover-Up. The spell won't be countered when Devious Cover-Up resolves, but you'll still shuffle cards into your library.",
+      "cards": [
+        "Devious Cover-Up"
+      ]
+    },
+    {
+      "text": "Activated abilities contain a colon. They're generally written \"[Cost]: [Effect].\" Some keyword abilities (such as equip and unearth) are activated abilities and will have colons in their reminder text.",
+      "cards": [
+        "Defabricate"
+      ]
+    },
+    {
+      "text": "Activated abilities contain a colon. They're generally written \"[Cost]: [Effect].\" Some keywords are activated abilities and will have colons in their reminder text.",
+      "cards": [
+        "Quicksilver Elemental"
+      ]
+    },
+    {
+      "text": "Activating a card's unearth ability isn't the same as casting that card. The unearth ability is put on the stack, but the card is not. Spells and abilities that interact with activated abilities (such as Defabricate's second mode) will interact with unearth, but spells and abilities that interact with spells (such as Scatter Ray) will not.",
+      "cards": [
+        "Meticulous Excavation"
+      ]
+    },
+    {
+      "text": "Aerith's last ability checks at the moment it would trigger to see if you gained life this turn. If you didn't, the ability won't trigger at all. Once your end step begins, it's too late to gain life in order to cause this ability to trigger. However, the last part of the ability will check how much life you've gained as the ability resolves, so if you've only gained 5 life this turn by the time the end step comes around, you could still gain 2 more life while this ability is on the stack in order to return the target creature card to the battlefield instead of your hand.",
+      "cards": [
+        "Aerith, Last Ancient"
+      ]
+    },
+    {
+      "text": "After the activated ability resolves, the creature will not retain any of its previous colors or creature types—it will be only a blue Shark or a blue Octopus. Its other card types (such as artifact) and supertypes (such as legendary), if any, will remain unchanged.",
+      "cards": [
+        "Astroquarium"
+      ]
+    },
+    {
+      "text": "All of the -1/-1 counters must be put on a single creature. You can't choose to split them up between multiple creatures.",
+      "cards": [
+        "Cinder Strike"
+      ]
+    },
+    {
+      "text": "Although a creature put onto the battlefield this way is attacking, it was never declared as an attacking creature. Abilities that trigger whenever a creature attacks won't trigger when that creature enters attacking.",
+      "cards": [
+        "Karai, Future of the Foot"
+      ]
+    },
+    {
+      "text": "Although the token is attacking, it was never declared as an attacking creature (for purposes of abilities that trigger whenever a creature attacks, for example, like training).",
+      "cards": [
+        "Runo Stromkirk // Krothuss, Lord of the Deep"
+      ]
+    },
+    {
+      "text": "An ability that offers a bonus if an opponent has eight or more cards in their graveyard won’t provide additional benefits if more than one opponent has eight or more cards in their graveyard. There are also no additional benefits no matter how many cards are in an opponent’s graveyard, as long as there are at least eight.",
+      "cards": [
+        "Anticognition"
+      ]
+    },
+    {
+      "text": "An attacking or blocking creature that phases out is removed from combat.",
+      "cards": [
+        "Divine Smite"
+      ]
+    },
+    {
+      "text": "An opus ability resolves before the spell that caused it to trigger. It resolves even if that spell is countered or otherwise leaves the stack.",
+      "cards": [
+        "Exhibition Tidecaller"
+      ]
+    },
+    {
+      "text": "Anafenza's first ability can target any tapped creature you control. That creature doesn't necessarily have to be attacking.",
+      "cards": [
+        "Anafenza, the Foremost"
+      ]
+    },
+    {
+      "text": "Anafenza's last ability cares only what the card would be in the zone it's moving from, not what it would be in the graveyard. For example, if a land card you control becomes a creature due to an effect and then dies, the land card will be exiled. But if a creature card with bestow is an Aura when it would be put into the graveyard, it ends up in the graveyard.",
+      "cards": [
+        "Anafenza, the Foremost"
+      ]
+    },
+    {
+      "text": "Anticognition can target a spell that can’t be countered. You’ll still scry 2 if an opponent has eight or more cards in their graveyard.",
+      "cards": [
+        "Anticognition"
+      ]
+    },
+    {
+      "text": "Anticognition will counter the spell and let you scry 2 if any opponent has eight or more cards in their graveyard, not just that spell’s controller.",
+      "cards": [
+        "Anticognition"
+      ]
+    },
+    {
+      "text": "Any \"When [this creature] enters\" abilities of a copied creature will trigger when the token enters. Any \"As [this creature] enters\" or \"[This creature] enters with\" abilities of that copied creature will also work.",
+      "cards": [
+        "Mirror Universe Intrusion"
+      ]
+    },
+    {
+      "text": "Any continuous effects with a “for as long as” duration, such as that of Mind Flayer, ignore phased-out objects. If ignoring those objects causes the effect's conditions to no longer be met, the duration will expire.",
+      "cards": [
+        "Divine Smite"
+      ]
+    },
+    {
+      "text": "Any enters-the-battlefield abilities of the copied creature will trigger when the token enters the battlefield. Any “As [this creature] enters the battlefield” or “[This creature] enters the battlefield with” abilities of the copied creature will also work.",
+      "cards": [
+        "Runo Stromkirk // Krothuss, Lord of the Deep"
+      ]
+    },
+    {
+      "text": "Any enters-the-battlefield abilities of the copied permanent will trigger when the token enters the battlefield. Any \"As [this permanent] enters the battlefield\" or \"[This permanent] enters the battlefield with\" abilities of the copied permanent will also work.",
+      "cards": [
+        "Mythos of Illuna"
+      ]
+    },
+    {
+      "text": "Any time you have priority, you may turn the face-down creature face up by revealing what its morph cost is and paying that cost. This is a special action. It doesn't use the stack and can't be responded to. Only a face-down permanent can be turned face up this way; a face-down spell cannot.",
+      "cards": [
+        "Kheru Spellsnatcher"
+      ]
+    },
+    {
+      "text": "Any triggered ability of another card that triggers whenever a permanent transforms will also trigger whenever a permanent converts.",
+      "cards": [
+        "Megatron, Tyrant // Megatron, Destructive Force"
+      ]
+    },
+    {
+      "text": "As Anoint with Affliction resolves, if the creature's controller has three or more poison counters, the creature will be exiled no matter what its mana value is. If the controller doesn't, the creature will be exiled only if its mana value is 3 or less.",
+      "cards": [
+        "Anoint with Affliction"
+      ]
+    },
+    {
+      "text": "As a creature is phased out, Auras and Equipment attached to it also phase out at the same time. Those Auras and Equipment will phase in at the same time that creature does, and they'll phase in still attached to that creature.",
+      "cards": [
+        "Divine Smite"
+      ]
+    },
+    {
+      "text": "At any time, you can look at a face-down spell or permanent you control. You can't look at face-down spells or permanents you don't control unless an effect instructs you to do so.",
+      "cards": [
+        "Kheru Spellsnatcher"
+      ]
+    },
+    {
+      "text": "At the beginning of the next end step, a permanent returned to the battlefield with unearth is exiled. This is a delayed triggered ability, and it can be countered by effects such as Defabricate that counter triggered abilities. If the ability is countered, the permanent will stay on the battlefield and the delayed triggered ability won't trigger again. However, the replacement effect will still exile the permanent if it eventually leaves the battlefield.",
+      "cards": [
+        "Meticulous Excavation"
+      ]
+    },
+    {
+      "text": "Because all attacking creatures are chosen at once, a creature returned this way can't attack during the same combat as it returns, even if it has haste.",
+      "cards": [
+        "Isareth the Awakener"
+      ]
+    },
+    {
+      "text": "Because delve isn't an alternative cost, it can be used in conjunction with alternative costs, such as flashback. It can also be used to pay for additional costs that include generic mana.",
+      "cards": [
+        "Sorcerous Squall"
+      ]
+    },
+    {
+      "text": "Because the permanent is on the battlefield both before and after it's turned face up, turning a permanent face up doesn't cause any enters-the-battlefield abilities to trigger.",
+      "cards": [
+        "Kheru Spellsnatcher"
+      ]
+    },
+    {
+      "text": "Because to die means to be put into a graveyard from the battlefield, a creature that is exiled instead doesn't \"die.\" Abilities that would trigger when it dies won't trigger.",
+      "cards": [
+        "Isareth the Awakener"
+      ]
+    },
+    {
+      "text": "Because tokens aren't cards, they never count for undergrowth abilities.",
+      "cards": [
+        "Necrotic Wound"
+      ]
+    },
+    {
+      "text": "Because you're already casting the card using an alternative cost (by casting it without paying its mana cost), you can't pay any other alternative costs for the card, including casting it face down using the morph ability. You can pay additional costs, such as kicker costs. If the card has any mandatory additional costs, you must pay those.",
+      "cards": [
+        "Kheru Spellsnatcher"
+      ]
+    },
+    {
+      "text": "Blitz of the Thunder-Raptor is still on the stack while you determine how much damage is dealt. It isn’t in your graveyard to contribute to that amount of damage.",
+      "cards": [
+        "Blitz of the Thunder-Raptor"
+      ]
+    },
+    {
+      "text": "Blitz of the Thunder-Raptor’s replacement effect will exile the target creature or planeswalker if it would die this turn for any reason, not just due to lethal damage. It applies to the target creature or planeswalker even if Blitz of the Thunder-Raptor deals no damage to it (most likely because you have no instant or sorcery cards in your graveyard).",
+      "cards": [
+        "Blitz of the Thunder-Raptor"
+      ]
+    },
+    {
+      "text": "Both commanders start in the command zone, and the remaining 98 cards (or 58 cards in a Commander Draft game) of your deck are shuffled to become your library.",
+      "cards": [
+        "Jeska, Thrice Reborn"
+      ]
+    },
+    {
+      "text": "Both commanders start in the command zone, and the remaining 98 cards of your deck are shuffled to become your library.",
+      "cards": [
+        "Pir, Imaginative Rascal"
+      ]
+    },
+    {
+      "text": "Cards are discarded in a Magic game only from a player's hand. Effects that put cards into a player's graveyard from anywhere else do not cause those cards to be discarded.",
+      "cards": [
+        "Welcome to the Fold"
+      ]
+    },
+    {
+      "text": "Cards in the Wilds of Eldraine main set create six different Role tokens: Cursed, Monster, Royal, Sorcerer, Wicked, and Young Hero. A seventh Role token, Virtuous, is created by Ellivere of the Wild Court, the commander of the \"Virtue and Valor\" Commander Deck.",
+      "cards": [
+        "Faunsbane Troll"
+      ]
+    },
+    {
+      "text": "Cards with the ability word \"descend N\" have abilities that care if you have at least N permanent cards in your graveyard.",
+      "cards": [
+        "Join the Dead"
+      ]
+    },
+    {
+      "text": "Casting a spell with madness ignores the timing rules based on the card's card type. For example, you can cast a sorcery with madness if you discard it during an opponent's turn.",
+      "cards": [
+        "Welcome to the Fold"
+      ]
+    },
+    {
+      "text": "Chandra's last ability doesn't change when you may cast those spells. For example, you can't cast a sorcery spell from your hand during combat.",
+      "cards": [
+        "Chandra, Flame's Catalyst"
+      ]
+    },
+    {
+      "text": "Chandra’s first ability will put a counter on herself as well as any other red planeswalkers you control. This doesn’t cause any other planeswalkers’ loyalty abilities to be activated.",
+      "cards": [
+        "Chandra, Acolyte of Flame"
+      ]
+    },
+    {
+      "text": "Checks the number of cards in your graveyard when it starts resolving. You may drop below seven cards during resolution, but that won't stop it from resolving.",
+      "cards": [
+        "Stitch Together"
+      ]
+    },
+    {
+      "text": "Choices made for permanents as they entered the battlefield are remembered when they phase in.",
+      "cards": [
+        "Divine Smite"
+      ]
+    },
+    {
+      "text": "Combustion Technique's replacement effect will exile the target creature if it would die this turn for any reason, not just due to lethal damage.",
+      "cards": [
+        "Combustion Technique"
+      ]
+    },
+    {
+      "text": "Controlling a player doesn't allow you to look at that player's sideboard. If an effect instructs that player to choose a card from outside the game, you can't have that player choose any card.",
+      "cards": [
+        "Secret of Bloodbending"
+      ]
+    },
+    {
+      "text": "Controlling more than one planeswalker of the appropriate type won’t have any more of a benefit than just controlling one.",
+      "cards": [
+        "Gideon's Triumph"
+      ]
+    },
+    {
+      "text": "Converting a permanent doesn't affect any Auras or Equipment that are attached to it. Similarly, any counters on the permanent will remain on that permanent after it converts. Any continuous effects from a resolved spell or ability will continue to affect it. Any spells or abilities on the stack that target a permanent continue to do so after that permanent converts.",
+      "cards": [
+        "Megatron, Tyrant // Megatron, Destructive Force"
+      ]
+    },
+    {
+      "text": "Creature cards with other types, such as artifact creature cards, count for undergrowth abilities.",
+      "cards": [
+        "Necrotic Wound"
+      ]
+    },
+    {
+      "text": "Creatures destroyed by an instant that you cast normally can cause a trigger that allows the instant to be cast again. For example, cast Terror on an opponent’s creature. The creature is destroyed, triggering Toshiro’s ability, and then the Terror is put into your graveyard. You can put Toshiro’s ability on the stack targeting the Terror and then recast it when the ability resolves.",
+      "cards": [
+        "Toshiro Umezawa"
+      ]
+    },
+    {
+      "text": "Delve doesn't change a spell's mana cost or mana value. For example, Sorcerous Squall's mana value is 9 even if you exiled three cards to cast it.",
+      "cards": [
+        "Sorcerous Squall"
+      ]
+    },
+    {
+      "text": "Determining what excess damage would be dealt to a creature is similar to how combat damage from a creature with trample is handled. Start with the amount of damage being dealt to the creature and determine what is \"lethal.\" This is usually the creature's toughness minus the amount of damage that it already has marked on it, but ignoring any replacement or prevention effects that will modify this damage. Also ignore whether the creature has an ability such as indestructible that will result in it not being destroyed by this damage.",
+      "cards": [
+        "Megatron, Tyrant // Megatron, Destructive Force"
+      ]
+    },
+    {
+      "text": "Devious Cover-Up can't target itself at all. You can't try to counter it with itself and shuffle cards in, and you can't use its effect to shuffle itself into your library.",
+      "cards": [
+        "Devious Cover-Up"
+      ]
+    },
+    {
+      "text": "Devoid doesn't affect the color identity of the card for the purposes of the Commander variant. For example, while Abstruse Appropriation is colorless because it has devoid, its color identity is still white and black, and it can't be included in a Commander deck where the commander's color identity doesn't include both white and black.",
+      "cards": [
+        "Fanged Flames"
+      ]
+    },
+    {
+      "text": "Each creature with lifelink dealing combat damage causes a separate life-gaining event. For example, if two creatures you control with lifelink deal combat damage at the same time, The Destined White Mage's third ability will trigger twice. However, if a single creature you control with lifelink deals combat damage to multiple creatures, players, planeswalkers, and/or battles at the same time (perhaps because it has trample or was blocked by more than one creature), the ability will trigger only once.",
+      "cards": [
+        "The Destined White Mage"
+      ]
+    },
+    {
+      "text": "Each face of a double-faced card has its own set of characteristics: name, types, subtypes, power and toughness, loyalty, abilities, and so on. While a double-faced card is on the battlefield, consider only the characteristics of the face that's currently up. The other set of characteristics is ignored. While a double-faced card isn't on the battlefield, consider only the characteristics of its front face.",
+      "cards": [
+        "Jace, Vryn's Prodigy // Jace, Telepath Unbound"
+      ]
+    },
+    {
+      "text": "Each of the copies will have the same targets as the spell it's copying unless you choose new ones. You may change any number of the targets, including all of them or none of them. If, for one of the targets, you can't choose a new legal target, then it remains unchanged (even if the current target is illegal). If there are two copies, you may change the targets of each of them to different legal targets.",
+      "cards": [
+        "Increasing Vengeance"
+      ]
+    },
+    {
+      "text": "Each token created by Mirror Universe Intrusion copies exactly what was printed on the original creature and nothing else, with the listed exception (unless that creature is copying something else or is a token; see below). It doesn't copy whether that creature is tapped or untapped, whether it has any counters on it or Auras and Equipment attached to it, or any non-copy effects that have changed its power, toughness, types, color, and so on.",
+      "cards": [
+        "Mirror Universe Intrusion"
+      ]
+    },
+    {
+      "text": "Each token must attack the appropriate player if able.",
+      "cards": [
+        "Impulsivity"
+      ]
+    },
+    {
+      "text": "Effects that modify the creature’s power or toughness (such as the effect of Giant Growth) will apply no matter when they started to take effect. The same is true for counters that change its power or toughness (such as +1/+1 counters).",
+      "cards": [
+        "Astroquarium"
+      ]
+    },
+    {
+      "text": "Effects that say “If a [quality] was beheld” only care if a card of that quality was revealed or a permanent you control of that quality was chosen. No matter what happens to that card or permanent after that, it was still beheld, and any additional effects that depend on that card or permanent being beheld will still happen.",
+      "cards": [
+        "Dispelling Exhale"
+      ]
+    },
+    {
+      "text": "Efreet Flamepainter’s triggered ability lets you cast the spell immediately, ignoring timing restrictions. It doesn’t let you choose to cast it at a later time.",
+      "cards": [
+        "Efreet Flamepainter"
+      ]
+    },
+    {
+      "text": "Elspeth's Smite's replacement effect will exile the target creature or planeswalker if it would die this turn for any reason, not just due to lethal damage.",
+      "cards": [
+        "Elspeth's Smite"
+      ]
+    },
+    {
+      "text": "Encore is an activated ability that functions from the graveyard. \"Encore [cost]\" means \"[Cost], Exile this card from your graveyard: For each opponent, create a token that's a copy of this card that attacks that opponent this turn if able. The tokens gain haste. Sacrifice them at the beginning of the next end step. Activate only as a sorcery.\"",
+      "cards": [
+        "Impulsivity"
+      ]
+    },
+    {
+      "text": "Even if the cost of the spell or ability that waterbend is part of increases or decreases, you still may only tap artifacts or creatures to pay for costs up to the amount of the generic mana in the waterbend cost.",
+      "cards": [
+        "Secret of Bloodbending"
+      ]
+    },
+    {
+      "text": "Excess damage caused by a spell or ability is similar to how combat damage from a creature with trample is handled. Start with the amount of damage being dealt to the creature and determine what is \"lethal.\" This is the creature's toughness minus the amount of damage that it already has marked on it, but ignoring any replacement or prevention effects that will modify this damage. Also ignore whether the creature has an ability such as indestructible that will result in it not being destroyed by this damage.",
+      "cards": [
+        "Gandalf's Sanction"
+      ]
+    },
+    {
+      "text": "Excess damage has been dealt to a creature if the damage dealt to it is greater than lethal damage. Usually, this means damage greater than its toughness, although damage already marked on the creature is taken into account.",
+      "cards": [
+        "Pigment Storm"
+      ]
+    },
+    {
+      "text": "Excess damage is calculated in a way similar to the way trample is handled. Start with the amount of damage being dealt to the creature and determine what is lethal. Usually, this is the creature's toughness minus the damage already marked on it, ignoring any replacement or prevention effects that will modify this damage. Also ignore whether the creature won't actually be destroyed by this damage, perhaps because it has indestructible.",
+      "cards": [
+        "Ravenous Tyrannosaurus"
+      ]
+    },
+    {
+      "text": "Exiling the card with encore is a cost to activate the encore ability. Once you announce that you're activating it, no player may take actions until you've finished. They can't try to remove the card from your graveyard to stop you from paying the cost.",
+      "cards": [
+        "Impulsivity"
+      ]
+    },
+    {
+      "text": "Fatal Push can target any creature, even one with mana value 5 or greater. The creature's mana value is checked only as Fatal Push resolves.",
+      "cards": [
+        "Fatal Push"
+      ]
+    },
+    {
+      "text": "Feed the Flames's replacement effect will exile the target creature if it would die this turn for any reason, not just due to lethal damage.",
+      "cards": [
+        "Feed the Flames"
+      ]
+    },
+    {
+      "text": "Ferocious abilities of instants and sorceries that don’t use the word “instead” will provide an additional effect if you control a creature with power 4 or greater as they resolve.",
+      "cards": [
+        "Stubborn Denial"
+      ]
+    },
+    {
+      "text": "Fiery Annihilation can target a creature that has no Equipment attached to it.",
+      "cards": [
+        "Fiery Annihilation"
+      ]
+    },
+    {
+      "text": "Fiery Annihilation's replacement effect will exile the target creature if it would die this turn for any reason, not just due to lethal damage.",
+      "cards": [
+        "Fiery Annihilation"
+      ]
+    },
+    {
+      "text": "For a creature affected by Jeska's second ability, if that creature has trample, only the damage dealt to the defending player is tripled (as long as that player is one of your opponents). For example, say you activate that ability targeting a 5/5 creature with trample, attack one of your opponents with that creature, and that creature is blocked by a 3/3 creature. You could assign 3 damage to the blocking creature and 2 damage to the defending player. If you did, your attacker would deal 3 damage to the blocking creature and 6 damage (2 damage tripled) to the defending player. All of the damage remains combat damage.",
+      "cards": [
+        "Jeska, Thrice Reborn"
+      ]
+    },
+    {
+      "text": "Gandalf's Sanction is not yet in your graveyard when you determine the value of X.",
+      "cards": [
+        "Gandalf's Sanction"
+      ]
+    },
+    {
+      "text": "Gideon’s Triumph can be cast after combat damage has been dealt. In this case, the target player chooses one or two creatures that attacked or blocked this turn and have survived combat damage.",
+      "cards": [
+        "Gideon's Triumph"
+      ]
+    },
+    {
+      "text": "Gideon’s Triumph can be cast before combat damage has been dealt. In this case, it can be cast before or after blockers have been chosen.",
+      "cards": [
+        "Gideon's Triumph"
+      ]
+    },
+    {
+      "text": "Gideon’s Triumph targets the player, not the creature or creatures to be sacrificed. A creature with hexproof may be sacrificed this way.",
+      "cards": [
+        "Gideon's Triumph"
+      ]
+    },
+    {
+      "text": "Halo Forager's enters-the-battlefield ability triggers and goes on the stack without a target. If you pay {X}, the second \"reflexive\" triggered ability will trigger. You'll choose the target instant or sorcery card for that second ability at that time, based on the value you chose for X. X can be 0.",
+      "cards": [
+        "Halo Forager"
+      ]
+    },
+    {
+      "text": "Hexproof and shroud won't prevent a Role from becoming attached to a permanent if the ability creating that Role attached to that permanent doesn't target it.",
+      "cards": [
+        "Faunsbane Troll"
+      ]
+    },
+    {
+      "text": "Hinder's controller, not necessarily the controller of the countered spell, chooses where the countered spell goes.",
+      "cards": [
+        "Hinder"
+      ]
+    },
+    {
+      "text": "If Betrayer's Bargain resolves, its effect causes the creature to be exiled any time it would die that turn, not just if it would die as a result of damage dealt by Betrayer's Bargain.",
+      "cards": [
+        "Betrayer's Bargain"
+      ]
+    },
+    {
+      "text": "If Bleed Dry resolves, its effect causes the creature to be exiled any time it would die that turn, not just if it would die as a result of having toughness 0 or less.",
+      "cards": [
+        "Bleed Dry"
+      ]
+    },
+    {
+      "text": "If Dreadhorde Arcanist leaves the battlefield before its triggered ability resolves, use its power as it last existed on the battlefield to check whether the card is still a legal target.",
+      "cards": [
+        "Dreadhorde Arcanist"
+      ]
+    },
+    {
+      "text": "If Faunsbane Troll is no longer on the battlefield or no longer a creature when its activated ability resolves, it doesn't fight the target creature, but the effect that causes the target creature to be exiled any time it would die that turn still applies.",
+      "cards": [
+        "Faunsbane Troll"
+      ]
+    },
+    {
+      "text": "If Faunsbane Troll's activated ability resolves, its effect causes the creature to be exiled any time it would die that turn, not just if it would die as a result of damage dealt by Faunsbane Troll.",
+      "cards": [
+        "Faunsbane Troll"
+      ]
+    },
+    {
+      "text": "If Isareth leaves the battlefield, the replacement effect continues to apply. If one of the creatures it returned would leave the battlefield, it'll be exiled instead.",
+      "cards": [
+        "Isareth the Awakener"
+      ]
+    },
+    {
+      "text": "If Megatron has deathtouch as the reflexive triggered ability resolves, 1 damage is lethal damage, and any amount beyond that is excess damage.",
+      "cards": [
+        "Megatron, Tyrant // Megatron, Destructive Force"
+      ]
+    },
+    {
+      "text": "If Mirror Universe Intrusion is kicked, it targets an opponent and doesn't target any creatures.",
+      "cards": [
+        "Mirror Universe Intrusion"
+      ]
+    },
+    {
+      "text": "If Vengeance Mission isn't on the battlefield as its ability resolves, use the number of quest counters it had on it before it left the battlefield to determine whether or not the opponent loses 2 life, noting that you won't be able to put another quest counter on it for that time the ability resolves.",
+      "cards": [
+        "Vengeance Mission"
+      ]
+    },
+    {
+      "text": "If a card in your graveyard has {X} in its mana cost, X is 0 for the purpose of determining its mana value and you must choose 0 as the value of X when casting it without paying its mana cost.",
+      "cards": [
+        "Seifer Almasy"
+      ]
+    },
+    {
+      "text": "If a card in your graveyard has {X} in its mana cost, X is considered to be 0 while you target it with Chandra’s last ability; however, once you begin to cast it, you choose a value for X. If this causes the mana value to become greater than 3, you can still cast the spell.",
+      "cards": [
+        "Chandra, Acolyte of Flame"
+      ]
+    },
+    {
+      "text": "If a card in your graveyard has {X} in its mana cost, X is considered to be 0.",
+      "cards": [
+        "Isareth the Awakener"
+      ]
+    },
+    {
+      "text": "If a card in your hand is already revealed (perhaps because it was revealed to pay a cost of a spell that’s still on the stack or due to the effect of a card like Telepathy), you may reveal it again to pay the cost of another spell or ability that requires you to reveal a card from your hand.",
+      "cards": [
+        "Dispelling Exhale"
+      ]
+    },
+    {
+      "text": "If a copied creature has {X} in its mana cost, X is 0.",
+      "cards": [
+        "Mirror Universe Intrusion"
+      ]
+    },
+    {
+      "text": "If a copied creature is a token, the token that's created copies the original characteristics of that token as stated by the effect that created that token, with the listed exception.",
+      "cards": [
+        "Mirror Universe Intrusion"
+      ]
+    },
+    {
+      "text": "If a copied creature is copying something else, then the token enters as whatever that creature copied, with the listed exception.",
+      "cards": [
+        "Mirror Universe Intrusion"
+      ]
+    },
+    {
+      "text": "If a cost to cast a spell includes revealing a card, that card remains revealed from the time the spell is announced until the time it leaves the stack.",
+      "cards": [
+        "Dispelling Exhale"
+      ]
+    },
+    {
+      "text": "If a creature has +1/+1 counters and -1/-1 counters on it, state-based actions remove the same number of each so that it has only one kind of those counters on it. For example, if a creature has three +1/+1 counters on it and two -1/-1 counters are put on it, state-based actions will remove two of each of those kinds of counters, leaving the creature with just one +1/+1 counter.",
+      "cards": [
+        "Cinder Strike"
+      ]
+    },
+    {
+      "text": "If a creature has more than one party creature type, and there are multiple ways to count that creature that could result in a different number of creatures in your party, the highest such number is used. For example, if you control a Cleric and a Cleric Wizard, the number of creatures in your party is two. You can't choose to have it be just one by counting the Cleric Wizard first as a Cleric.",
+      "cards": [
+        "The Destined White Mage"
+      ]
+    },
+    {
+      "text": "If a creature is targeted by Jeska's second ability twice, combat damage it would deal one of your opponents is multiplied by nine. Three abilities multiply the damage by twenty-seven, and so on.",
+      "cards": [
+        "Jeska, Thrice Reborn"
+      ]
+    },
+    {
+      "text": "If a creature on the battlefield has {X} in its mana cost, X is considered to be 0.",
+      "cards": [
+        "Fatal Push"
+      ]
+    },
+    {
+      "text": "If a creature spell's sneak cost was paid, the creature it becomes enters tapped and attacking the same player, planeswalker, or battle as the creature that was returned to its owner's hand to pay its sneak cost. This is a rule specific to sneak; in other cases, when a creature is put onto the battlefield attacking, that creature's controller chooses which player, planeswalker, or battle it's attacking.",
+      "cards": [
+        "Karai, Future of the Foot"
+      ]
+    },
+    {
+      "text": "If a creature that has +1/+1 counters on it receives enough -1/-1 counters to cause it to be destroyed by lethal damage or put into its owner's graveyard for having 0 or less toughness, effects that refer to the counters on that creature when it died will see all of those +1/+1 and -1/-1 counters.",
+      "cards": [
+        "Cinder Strike"
+      ]
+    },
+    {
+      "text": "If a creature with an encoded card deals combat damage to more than one player simultaneously (perhaps because some of the combat damage was redirected), the triggered ability will trigger once for each player it deals combat damage to. Each ability will create a copy of the exiled card and allow you to cast it.",
+      "cards": [
+        "Arcane Heist"
+      ]
+    },
+    {
+      "text": "If a creature you control is dealt lethal damage at the same time that you gain life, it can't receive a counter from The Destined White Mage's second ability in time to save it.",
+      "cards": [
+        "The Destined White Mage"
+      ]
+    },
+    {
+      "text": "If a double-faced card is manifested, it will be put onto the battlefield face down (this is also true if it's put onto the battlefield face down some other way). Note that \"face down\" is not synonymous with \"with its back face up.\" A manifested double-faced card is a 2/2 creature with no name, mana cost, creature types, or abilities. While face down, it can't transform. If the front face of a manifested double-faced card is a creature card, you can turn it face up by paying its mana cost. If you do, its front face will be up. A double-faced card on the battlefield can't be turned face down.",
+      "cards": [
+        "Jace, Vryn's Prodigy // Jace, Telepath Unbound"
+      ]
+    },
+    {
+      "text": "If a face-down permanent leaves the battlefield, you must reveal it. You must also reveal all face-down spells and permanents you control if you leave the game or if the game ends.",
+      "cards": [
+        "Kheru Spellsnatcher"
+      ]
+    },
+    {
+      "text": "If a permanent has more than one Role attached to it controlled by the same player, each of those Roles except the one with the most recent timestamp is put into its owner's graveyard. This is a state-based action.",
+      "cards": [
+        "Faunsbane Troll"
+      ]
+    },
+    {
+      "text": "If a permanent returned to the battlefield with unearth would leave the battlefield for any reason, it's exiled instead—unless the spell or ability that's causing the permanent to leave the battlefield is actually trying to exile it! In that case, it succeeds at exiling it. If that spell or ability later returns the card to the battlefield (as Static Net might, for example), the permanent card will return to the battlefield as a new object with no relation to its previous existence. The unearth effects will no longer apply to it.",
+      "cards": [
+        "Meticulous Excavation"
+      ]
+    },
+    {
+      "text": "If a permanent spell with ravenous is copied, the copy will have the same value for X, and the token permanent that the spell becomes as it enters the battlefield will enter with X counters.",
+      "cards": [
+        "Mawloc"
+      ]
+    },
+    {
+      "text": "If a permanent your team controls would enter the battlefield with one or more counters of any kind on it, it enters with that many plus one instead.",
+      "cards": [
+        "Pir, Imaginative Rascal"
+      ]
+    },
+    {
+      "text": "If a spell is returned to its owner’s hand, it’s removed from the stack. The spell isn’t countered, but it won’t resolve. If a copy of a spell is returned to a hand this way, the copy will cease to exist the next time state-based actions are performed.",
+      "cards": [
+        "Brutal Expulsion"
+      ]
+    },
+    {
+      "text": "If a spell or ability copies Careful Consideration, the target player discards three cards for the copy after drawing four cards. This is because the copy wasn't cast at all.",
+      "cards": [
+        "Careful Consideration"
+      ]
+    },
+    {
+      "text": "If a static ability of another permanent applies only to noncreature permanents, that ability applies to a Vehicle with living metal only during your opponents' turns. For example, if you control Arcee, Acrobatic Coupe and March of the Machines, Arcee will be a 2/2 artifact creature during your turn and a 3/3 artifact creature (because its mana value is 3) during each opponent's turn.",
+      "cards": [
+        "Megatron, Tyrant // Megatron, Destructive Force"
+      ]
+    },
+    {
+      "text": "If a waterbend cost is part of the total cost to cast a spell or activate an ability, you may tap an untapped artifact or creature you control rather than pay one generic mana in that total cost any number of times up to a maximum of the amount of generic mana in the waterbend component of that total cost.",
+      "cards": [
+        "Secret of Bloodbending"
+      ]
+    },
+    {
+      "text": "If an Aura is put onto the battlefield without being cast, such as by being created as a token, the Aura's controller-to-be chooses what it will enchant as it enters the battlefield. An Aura put onto the battlefield this way doesn't target anything (so it could be attached to an opponent's permanent with hexproof, for example), but the Aura's enchant ability restricts what it can be attached to. If an Aura token can't legally be attached to anything, it isn't created.",
+      "cards": [
+        "Mythos of Illuna"
+      ]
+    },
+    {
+      "text": "If an artifact or creature you control has a mana ability with {T} in the cost, activating that ability while casting a spell or activating an ability with waterbend will result in the artifact or creature being tapped before you pay the spell's costs. You won't be able to tap it again for waterbend. Similarly, if you sacrifice an artifact or creature to activate a mana ability to pay a cost with waterbend, that artifact or creature won't be on the battlefield when you pay the spell's costs, so you won't be able to tap it for waterbend.",
+      "cards": [
+        "Secret of Bloodbending"
+      ]
+    },
+    {
+      "text": "If an effect allows you to cast a spell without paying its mana cost, you can't choose to cast it and pay unless another rule or effect allows you to cast that spell for a cost. Similarly, you can't waive a cost reduction unless that effect says you may. ",
+      "cards": [
+        "Mythos of Illuna"
+      ]
+    },
+    {
+      "text": "If an effect copies Might of Old Krosa while it's on the stack, the copy will give the creature only +2/+2, even if the original spell was cast during your main phase. This is because the copy is created on the stack and wasn't cast at all.",
+      "cards": [
+        "Might of Old Krosa"
+      ]
+    },
+    {
+      "text": "If an effect copies the Mythos spell, no mana was spent to cast the copy, so the copy won't receive the bonus.",
+      "cards": [
+        "Mythos of Illuna"
+      ]
+    },
+    {
+      "text": "If an effect includes multiple instructions to put one or more counters on a permanent, such as Lifecrafter's Gift does, Pir's effect applies to each of those instructions.",
+      "cards": [
+        "Pir, Imaginative Rascal"
+      ]
+    },
+    {
+      "text": "If an effect refers to a “[subtype] card,” it refers only to a card that has that subtype. For example, Teeming Dragonstorm is a card that cares about Dragons and features Dragons in its art, but it isn’t a Dragon card.",
+      "cards": [
+        "Dispelling Exhale"
+      ]
+    },
+    {
+      "text": "If an effect stops a token from attacking a specific player, that token can attack any player, planeswalker, or battle, or not attack at all. If the effect stops the token from attacking a specific player unless a cost is paid, you don't have to pay that cost unless you want to attack that player.",
+      "cards": [
+        "Impulsivity"
+      ]
+    },
+    {
+      "text": "If an exiled card has {X} in its mana cost, you must choose 0 as the value of X when casting it without paying its mana cost.",
+      "cards": [
+        "Deluxe Dragster"
+      ]
+    },
+    {
+      "text": "If an instant or sorcery card you cast this way goes to a zone other than exile or a graveyard, perhaps because one of its abilities says to put it into its owner's hand, it won't be exiled. This is true even if the card would be put into a graveyard later that turn.",
+      "cards": [
+        "Goblin Dark-Dwellers"
+      ]
+    },
+    {
+      "text": "If an instant or sorcery card you cast this way goes to a zone other than exile or a graveyard, perhaps because one of its abilities says to put it into its owner’s hand, it won’t be exiled. This is true even if that same card would be put into a graveyard later in the turn.",
+      "cards": [
+        "Daring Waverider"
+      ]
+    },
+    {
+      "text": "If an opponent gains control of your nonblack creature, you phase it out with Divine Smite, and the duration of the control-change effect expires before it phases back in, your creature phases in under your control as that opponent's next untap step begins. If they leave the game before their next untap step, it phases in as the next untap step begins after their turn would have begun.",
+      "cards": [
+        "Divine Smite"
+      ]
+    },
+    {
+      "text": "If an opponent has eight or more cards in their graveyard, Anticognition can still target only a creature or planeswalker spell.",
+      "cards": [
+        "Anticognition"
+      ]
+    },
+    {
+      "text": "If another permanent enters the battlefield as a copy of a creature with Ravenous, it will not enter with any counters from the ravenous ability.",
+      "cards": [
+        "Mawloc"
+      ]
+    },
+    {
+      "text": "If another player gains control of the creature, that player will control the triggered ability. That player will create a copy of the encoded card and may cast it.",
+      "cards": [
+        "Arcane Heist"
+      ]
+    },
+    {
+      "text": "If any of the named cards stops being an artifact, it won’t be considered by these abilities.",
+      "cards": [
+        "Crown of Empires"
+      ]
+    },
+    {
+      "text": "If combat damage dealt to the monarch causes that player to lose the game, the triggered ability that causes the controller of the attacking creature to become the monarch doesn't resolve. In most cases, the controller of the attacking creature will still become the monarch as it is likely their turn.",
+      "cards": [
+        "Court of Ardenvale"
+      ]
+    },
+    {
+      "text": "If either creature is an illegal target as Ram Through tries to resolve, the creature you control won’t deal damage to any creature or player.",
+      "cards": [
+        "Ram Through"
+      ]
+    },
+    {
+      "text": "If either target is illegal by the time Searing Blaze resolves, it still deals damage to the other target.",
+      "cards": [
+        "Searing Blaze"
+      ]
+    },
+    {
+      "text": "If one of the tokens can't attack for any reason (such as being tapped), then it doesn't attack. If there's a cost associated with having it attack, you aren't forced to pay that cost, so it doesn't have to attack in that case either.",
+      "cards": [
+        "Impulsivity"
+      ]
+    },
+    {
+      "text": "If one of the tokens somehow is under another player's control as the delayed triggered ability resolves, you can't sacrifice that token. It remains on the battlefield indefinitely, even if you regain control of it later.",
+      "cards": [
+        "Impulsivity"
+      ]
+    },
+    {
+      "text": "If one of these spells is copied, the controller of the copy will get the “Dragon bonus” only if a Dragon card was revealed as an additional cost. The copy wasn’t cast, so whether you controlled a Dragon won’t matter.",
+      "cards": [
+        "Silumgar's Scorn"
+      ]
+    },
+    {
+      "text": "If something refers to your commander while you have two commanders, it refers to one of them of your choice. If you are instructed to perform an action on your commander (e.g. put it from the command zone into your hand due to Command Beacon), you choose one of your commanders at the time the effect happens.",
+      "cards": [
+        "Jeska, Thrice Reborn"
+      ]
+    },
+    {
+      "text": "If the card has {X} in its mana cost, you must choose 0 as the value for X when casting it.",
+      "cards": [
+        "Kheru Spellsnatcher"
+      ]
+    },
+    {
+      "text": "If the copied creature had {X} in its mana cost, X is 0.",
+      "cards": [
+        "Runo Stromkirk // Krothuss, Lord of the Deep"
+      ]
+    },
+    {
+      "text": "If the copied creature is a token, the token created by Krothuss copies the original characteristics of that token as stated by the effect that put it onto the battlefield.",
+      "cards": [
+        "Runo Stromkirk // Krothuss, Lord of the Deep"
+      ]
+    },
+    {
+      "text": "If the copied creature was copying something else, the token enters the battlefield as whatever that creature was copying.",
+      "cards": [
+        "Runo Stromkirk // Krothuss, Lord of the Deep"
+      ]
+    },
+    {
+      "text": "If the copied permanent has {X} in its mana cost, X is 0.",
+      "cards": [
+        "Mythos of Illuna"
+      ]
+    },
+    {
+      "text": "If the copied permanent is copying something else, the token enters the battlefield as whatever that permanent is copying.",
+      "cards": [
+        "Mythos of Illuna"
+      ]
+    },
+    {
+      "text": "If the copied permanent is itself a token, the token created by Mythos of Illuna copies the original characteristics of that token as stated by the effect that created it.",
+      "cards": [
+        "Mythos of Illuna"
+      ]
+    },
+    {
+      "text": "If the creature leaves the battlefield, the exiled card will no longer be encoded on any creature. It will stay exiled.",
+      "cards": [
+        "Arcane Heist"
+      ]
+    },
+    {
+      "text": "If the delirium ability applies, that player must sacrifice a creature object and a planeswalker object if able. In the unusual case that the player controls a single permanent that's both a creature and a planeswalker, that player must sacrifice another creature or planeswalker (unless they control no other creatures and no other planeswalkers).",
+      "cards": [
+        "To the Slaughter"
+      ]
+    },
+    {
+      "text": "If the instant or sorcery card has {X} in its mana cost, you must choose 0 as its value.",
+      "cards": [
+        "Goblin Dark-Dwellers"
+      ]
+    },
+    {
+      "text": "If the mana cost of a card in your graveyard includes {X}, X is 0 for the purpose of determining its mana value.",
+      "cards": [
+        "Shepherd of the Clouds"
+      ]
+    },
+    {
+      "text": "If the monarch leaves the game during another player's turn, that player becomes the monarch. If the monarch leaves the game during their turn, the next player in turn order becomes the monarch.",
+      "cards": [
+        "Court of Ardenvale"
+      ]
+    },
+    {
+      "text": "If the spell Increasing Vengeance copies has an X whose value was determined as it was cast (like Earthquake does), the copy has the same value of X.",
+      "cards": [
+        "Increasing Vengeance"
+      ]
+    },
+    {
+      "text": "If the spell Increasing Vengeance copies is modal (that is, it says “Choose one —” or the like), the copies will have the same mode(s). You can't choose different ones.",
+      "cards": [
+        "Increasing Vengeance"
+      ]
+    },
+    {
+      "text": "If the spell has {X} in its mana cost, you must choose 0 as the value of X when casting it without paying its mana cost.",
+      "cards": [
+        "Sorcerous Squall"
+      ]
+    },
+    {
+      "text": "If the spell is an illegal target when Spell Crumple tries to resolve, it won’t resolve and none of its effects will happen. Spell Crumple will be put into its owner’s graveyard.",
+      "cards": [
+        "Spell Crumple"
+      ]
+    },
+    {
+      "text": "If the spell is not countered (because the spell it targets can't be countered), then it does not get exiled.",
+      "cards": [
+        "Dissipate"
+      ]
+    },
+    {
+      "text": "If the spell is not countered (because the spell it targets can't be countered), then this card's ability does not put the card onto the battlefield. The spell continues to resolve as normal.",
+      "cards": [
+        "Desertion"
+      ]
+    },
+    {
+      "text": "If the spell with cipher doesn’t resolve, none of its effects will happen, including cipher. The card will go to its owner’s graveyard and won’t be encoded on a creature.",
+      "cards": [
+        "Arcane Heist"
+      ]
+    },
+    {
+      "text": "If the target Equipment is no longer attached to the target creature when Fiery Annihilation resolves, it won't be exiled.",
+      "cards": [
+        "Fiery Annihilation"
+      ]
+    },
+    {
+      "text": "If the target creature is an illegal target by the time Flame Spill tries to resolve, the spell won’t resolve. It won’t deal damage to any player.",
+      "cards": [
+        "Flame Spill"
+      ]
+    },
+    {
+      "text": "If the target creature is an illegal target by the time Gandalf's Sanction tries to resolve, the spell won't resolve. It won't deal damage to any player.",
+      "cards": [
+        "Gandalf's Sanction"
+      ]
+    },
+    {
+      "text": "If the target creature is an illegal target by the time Pigment Storm tries to resolve, the spell won't resolve. It won't deal damage to any player.",
+      "cards": [
+        "Pigment Storm"
+      ]
+    },
+    {
+      "text": "If the target creature is an illegal target by the time the reflexive triggered ability tries to resolve, the ability won't resolve. It won't deal damage to any player.",
+      "cards": [
+        "Megatron, Tyrant // Megatron, Destructive Force"
+      ]
+    },
+    {
+      "text": "If the target creature is an illegal target or if the token is no longer a creature when the token's granted ability tries to resolve, the ability doesn't resolve. If it's a legal target but the token is no longer on the battlefield when the ability resolves, the target creature won't deal or be dealt damage.",
+      "cards": [
+        "Mythos of Illuna"
+      ]
+    },
+    {
+      "text": "If the target creature is an illegal target when Fiery Annihilation begins to resolve, the target Equipment (if any) won't be exiled.",
+      "cards": [
+        "Fiery Annihilation"
+      ]
+    },
+    {
+      "text": "If the target creature you control has deathtouch, 1 damage from it is lethal.",
+      "cards": [
+        "Ram Through"
+      ]
+    },
+    {
+      "text": "If the target of The Dawning Archaic's last ability has {X} in its mana cost, you must choose 0 as the value of X when casting it without paying its mana cost.",
+      "cards": [
+        "The Dawning Archaic"
+      ]
+    },
+    {
+      "text": "If the target permanent has unearth and was put onto the battlefield using its unearth ability, this effect can still exile it and return it to its owner's hand.",
+      "cards": [
+        "Meticulous Excavation"
+      ]
+    },
+    {
+      "text": "If the targeted player skips their next combat phase or turn, you'll control the next combat phase or turn the affected player actually takes.",
+      "cards": [
+        "Secret of Bloodbending"
+      ]
+    },
+    {
+      "text": "If the targeted spell can’t be countered, it won’t be put onto the bottom of its owner’s library. Spell Crumple will still be put on the bottom of its owner’s library.",
+      "cards": [
+        "Spell Crumple"
+      ]
+    },
+    {
+      "text": "If the token isn't a creature immediately after it enters the battlefield, the granted ability won't trigger. You can't take actions to make that token into a creature after it has entered the battlefield.",
+      "cards": [
+        "Mythos of Illuna"
+      ]
+    },
+    {
+      "text": "If the triggered ability that causes the monarch to draw a card goes on the stack and a different player becomes the monarch before that ability resolves, the first player will still draw the card.",
+      "cards": [
+        "Court of Ardenvale"
+      ]
+    },
+    {
+      "text": "If two or more Roles controlled by the same player become attached to a permanent at the same time (perhaps due to an effect such as that of Doubling Season), that player chooses which one to keep and which are put into their owners' graveyards.",
+      "cards": [
+        "Faunsbane Troll"
+      ]
+    },
+    {
+      "text": "If you activate a card's unearth ability but that card is removed from your graveyard before the ability resolves, that unearth ability will do nothing as it resolves.",
+      "cards": [
+        "Meticulous Excavation"
+      ]
+    },
+    {
+      "text": "If you activate the second ability of Jace, Telepath Unbound, you must follow the timing rules for the card's types. For example, if you target a sorcery card, you may cast it during your main phase when the stack is empty. You pay all the spell's costs.",
+      "cards": [
+        "Jace, Vryn's Prodigy // Jace, Telepath Unbound"
+      ]
+    },
+    {
+      "text": "If you are unable to cast the targeted card (there are no legal targets for the spell, for example), nothing happens when the ability resolves, and the card remains in its owner's graveyard.",
+      "cards": [
+        "Wrexial, the Risen Deep"
+      ]
+    },
+    {
+      "text": "If you can't cast the target instant or sorcery card, perhaps because there are no legal targets available, or if you choose not to cast it, it will remain in your graveyard.",
+      "cards": [
+        "Goblin Dark-Dwellers"
+      ]
+    },
+    {
+      "text": "If you can't place -1/-1 counters on any creatures you control (probably because you control no creatures), you can't choose to blight.",
+      "cards": [
+        "Cinder Strike"
+      ]
+    },
+    {
+      "text": "If you cast Jeska, Thrice Reborn and she is your commander, that casting counts for her first ability.",
+      "cards": [
+        "Jeska, Thrice Reborn"
+      ]
+    },
+    {
+      "text": "If you cast a card \"without paying its mana cost,\" you can't choose to cast it for any alternative costs, such as emerge costs. You can, however, pay additional costs. If the card has any mandatory additional costs, such as that of Incendiary Sabotage, you must pay those to cast the card.",
+      "cards": [
+        "Torrential Gearhulk"
+      ]
+    },
+    {
+      "text": "If you cast a card \"without paying its mana cost,\" you can't choose to cast it for any alternative costs. You can, however, pay additional costs. If the card has any mandatory additional costs, you must pay those to cast the card.",
+      "cards": [
+        "Dreadhorde Arcanist"
+      ]
+    },
+    {
+      "text": "If you cast a card \"without paying its mana cost,\" you can't pay alternative costs such as surge costs. You can pay additional costs. If the card has mandatory additional costs, you must pay those.",
+      "cards": [
+        "Goblin Dark-Dwellers"
+      ]
+    },
+    {
+      "text": "If you cast a card \"without paying its mana cost,\" you can't pay any alternative costs. On the other hand, if the card has additional costs (such as kicker or multikicker), you may pay those.",
+      "cards": [
+        "Wrexial, the Risen Deep"
+      ]
+    },
+    {
+      "text": "If you cast a spell \"without paying its mana cost\", you can't pay any alternative costs. You can, however, pay additional costs. If the spell has any mandatory additional costs, those must be paid to cast the card.",
+      "cards": [
+        "Sorcerous Squall"
+      ]
+    },
+    {
+      "text": "If you cast a spell \"without paying its mana cost,\" you can't choose to cast it for any alternative costs. You can, however, pay additional costs. If the card has any mandatory additional costs, those must be paid to cast the spell.",
+      "cards": [
+        "Chandra, Flame's Catalyst"
+      ]
+    },
+    {
+      "text": "If you cast a spell \"without paying its mana cost,\" you can't choose to cast it for any alternative costs. You can, however, pay additional costs. If the card has any mandatory additional costs, you must pay those to cast the spell.",
+      "cards": [
+        "Seifer Almasy"
+      ]
+    },
+    {
+      "text": "If you cast a spell with ascend, you don’t get the city’s blessing until it resolves. Players may respond to that spell by trying to change whether you get the city’s blessing.",
+      "cards": [
+        "Expel from Orazca"
+      ]
+    },
+    {
+      "text": "If you cast a spell “without paying its mana cost,” you can’t choose to cast it for any alternative costs. You can, however, pay additional costs, such as kicker costs. If the spell has any mandatory additional costs those must be paid to cast the spell.",
+      "cards": [
+        "Transcendent Dragon"
+      ]
+    },
+    {
+      "text": "If you cast a spell “without paying its mana cost,” you can’t choose to cast it for any alternative costs. You can, however, pay additional costs, such as kicker costs. If the spell has any mandatory additional costs, those must be paid to cast the spell.",
+      "cards": [
+        "Arcane Heist"
+      ]
+    },
+    {
+      "text": "If you cast a spell “without paying its mana cost,” you can’t choose to cast it for any alternative costs. You can, however, pay additional costs. If the spell has any mandatory additional costs, those must be paid to cast the spell.",
+      "cards": [
+        "Efreet Flamepainter"
+      ]
+    },
+    {
+      "text": "If you cast a spell “without paying its mana cost”, you can’t choose to cast it for any alternative costs. You can, however, pay additional costs. If the spell has any mandatory additional costs, those must be paid to cast the spell.",
+      "cards": [
+        "Daring Waverider"
+      ]
+    },
+    {
+      "text": "If you cast an instant or sorcery spell, you do so as part of the resolution of Sorcerous Squall. You can't wait to cast one later in the turn. Timing restrictions based on a spell's type are ignored.",
+      "cards": [
+        "Sorcerous Squall"
+      ]
+    },
+    {
+      "text": "If you cast an instant or sorcery, it goes to its owner’s graveyard when it resolves.",
+      "cards": [
+        "Spelljack"
+      ]
+    },
+    {
+      "text": "If you cast the card, you do so as part of the resolution of Dreadhorde Arcanist's triggered ability. You can't wait to cast it later in the turn. Timing permissions based on a card's type are ignored, and the spell will resolve before blockers are declared.",
+      "cards": [
+        "Dreadhorde Arcanist"
+      ]
+    },
+    {
+      "text": "If you cast the card, you do so as part of the resolution of Torrential Gearhulk's triggered ability. You can't wait to cast it later in the turn. Timing restrictions (such as \"Cast [this card] only during combat\") still apply.",
+      "cards": [
+        "Torrential Gearhulk"
+      ]
+    },
+    {
+      "text": "If you cast the instant or sorcery card, you do so as part of the resolution of the triggered ability. You can't wait to cast them later in the turn. Timing restrictions based on a card's type are ignored.",
+      "cards": [
+        "Deluxe Dragster"
+      ]
+    },
+    {
+      "text": "If you cast the targeted card and it would be put into its owner's graveyard from the stack for any reason (either because it resolves or because it's countered), that card is exiled instead.",
+      "cards": [
+        "Wrexial, the Risen Deep"
+      ]
+    },
+    {
+      "text": "If you choose not to cast a card with madness when the madness triggered ability resolves, it's put into your graveyard. Madness doesn't give you another chance to cast it later.",
+      "cards": [
+        "Welcome to the Fold"
+      ]
+    },
+    {
+      "text": "If you choose not to cast the copy, or you can’t cast it (perhaps because there are no legal targets available), the copy will cease to exist the next time state-based actions are performed. You won’t get a chance to cast the copy at a later time.",
+      "cards": [
+        "Arcane Heist"
+      ]
+    },
+    {
+      "text": "If you choose to cast the instant or sorcery card, you do so while Impulsivity's first ability is resolving and still on the stack. You can't wait to cast it later in the turn. Timing restrictions based on the card's type are ignored.",
+      "cards": [
+        "Impulsivity"
+      ]
+    },
+    {
+      "text": "If you chose a Dragon you control, use that Dragon's power as Dragon's Fire resolves to determine how much damage is dealt. If the Dragon you chose is no longer on the battlefield as Dragon's Fire resolves, Dragon's Fire will deal damage equal to the power it had the last time it was on the battlefield.",
+      "cards": [
+        "Dragon's Fire"
+      ]
+    },
+    {
+      "text": "If you clash with the owner of the targeted creature and win, the owner of the creature decides where to put to card revealed during the clash before you decide whether to put the creature on top of that library. You know the player's decision before you make your decision.",
+      "cards": [
+        "Whirlpool Whelm"
+      ]
+    },
+    {
+      "text": "If you control artifacts named Scepter of Empires and Throne of Empires, the targeted creature won’t be tapped. You’ll just gain control of it.",
+      "cards": [
+        "Crown of Empires"
+      ]
+    },
+    {
+      "text": "If you control more than one Bird, the controller of the target spell still only needs to pay {4}.",
+      "cards": [
+        "Dazzling Denial"
+      ]
+    },
+    {
+      "text": "If you control more than one creature with flying, Lofty Denial still requires only {4}.",
+      "cards": [
+        "Lofty Denial"
+      ]
+    },
+    {
+      "text": "If you control ten permanents but don’t control a permanent or resolving spell with ascend, you don’t get the city’s blessing. For example, if you control ten permanents, lose control of one, then cast Golden Demise, you won’t have the city’s blessing and the spell will affect creatures you control.",
+      "cards": [
+        "Expel from Orazca"
+      ]
+    },
+    {
+      "text": "If you controlled a Mount as you finished casting Steer Clear, it doesn’t matter whether you still control one as the spell resolves. Steer Clear will still deal 4 damage.",
+      "cards": [
+        "Steer Clear"
+      ]
+    },
+    {
+      "text": "If you copy a permanent spell cast this way, the copy has the characteristics of the card's back face, even though it isn't itself a double-faced card.",
+      "cards": [
+        "Megatron, Tyrant // Megatron, Destructive Force"
+      ]
+    },
+    {
+      "text": "If you discard a card with madness to pay the cost of a spell or activated ability, that card's madness triggered ability (and the spell that card becomes, if you choose to cast it) will resolve before the spell or ability the discard paid for.",
+      "cards": [
+        "Welcome to the Fold"
+      ]
+    },
+    {
+      "text": "If you discard a card with madness while a spell or ability is resolving, it moves immediately to exile. Continue resolving that spell or ability, noting that the card you discarded is not in your graveyard at this time. Its madness triggered ability will be placed onto the stack once that spell or ability has completely resolved.",
+      "cards": [
+        "Welcome to the Fold"
+      ]
+    },
+    {
+      "text": "If you discard a card with madness while resolving the ability of Jace, Vryn's Prodigy, you'll need to already have five other cards in your graveyard to satisfy that ability's condition. You can't choose to put the card directly into your graveyard to satisfy it.",
+      "cards": [
+        "Jace, Vryn's Prodigy // Jace, Telepath Unbound"
+      ]
+    },
+    {
+      "text": "If you don't cast the card that turn, nothing happens. It remains in your graveyard.",
+      "cards": [
+        "Jace, Vryn's Prodigy // Jace, Telepath Unbound"
+      ]
+    },
+    {
+      "text": "If you don't win the clash, the targeted creature always goes to its owner's hand. If you win the clash, you choose whether the creature goes to its owner's hand or the top of its owner's library.",
+      "cards": [
+        "Whirlpool Whelm"
+      ]
+    },
+    {
+      "text": "If you don’t reveal a Dragon card from your hand, you must control a Dragon as you are finished casting the spell to get the bonus. For example, if you lose control of your only Dragon while casting the spell (because, for example, you sacrificed it to activate a mana ability), you won’t get the bonus.",
+      "cards": [
+        "Silumgar's Scorn"
+      ]
+    },
+    {
+      "text": "If you gain an amount of life \"for each\" of something or \"equal to the number\" of something, that life is gained as one event and The Destined White Mage's third ability triggers only once.",
+      "cards": [
+        "The Destined White Mage"
+      ]
+    },
+    {
+      "text": "If you have both scried and surveilled this turn, you will still put only one +1/+1 counter on that creature.",
+      "cards": [
+        "Desperate Futurescribe"
+      ]
+    },
+    {
+      "text": "If you have no cards in hand while Chandra's last ability is resolving, you still draw seven cards and may cast spells from your hand without paying their mana costs this turn.",
+      "cards": [
+        "Chandra, Flame's Catalyst"
+      ]
+    },
+    {
+      "text": "If you have no creature cards in your graveyard, the target creature gets -0/-0, and it will still be exiled if it would die this turn.",
+      "cards": [
+        "Necrotic Wound"
+      ]
+    },
+    {
+      "text": "If you have the city’s blessing and choose not to put the target nonland permanent on top of its owner’s library, it’s returned to its owner’s hand.",
+      "cards": [
+        "Expel from Orazca"
+      ]
+    },
+    {
+      "text": "If you make two copies of an ability that can be activated once a turn, you can activate each of them once a turn.",
+      "cards": [
+        "Quicksilver Elemental"
+      ]
+    },
+    {
+      "text": "If you return an Aura to the battlefield this way, you choose what it will enchant as it enters the battlefield. This doesn't target any player or permanent, so you could attach an Aura to a permanent with hexproof controlled by an opponent, for example. If there's nothing the Aura can legally enchant, it stays in the graveyard.",
+      "cards": [
+        "Emeria Shepherd"
+      ]
+    },
+    {
+      "text": "If you return an Aura to the battlefield this way, you choose what the Aura will enchant just before it enters the battlefield. An Aura returning to the battlefield this way doesn’t target the player or permanent it will enchant, so permanents or players with hexproof may be chosen; however, the chosen recipient must be able to legally be enchanted by the Aura, so a player or permanent with protection from one of the Aura’s qualities can’t be chosen this way. If there’s nothing legal for the Aura to enchant, it stays in the graveyard.",
+      "cards": [
+        "Shepherd of the Clouds"
+      ]
+    },
+    {
+      "text": "If you somehow remove a corpse counter from a creature Isareth has returned to the battlefield, the replacement effect that will exile it continues to apply. The counter is only to help remind you which creatures will be exiled if they would leave the battlefield.",
+      "cards": [
+        "Isareth the Awakener"
+      ]
+    },
+    {
+      "text": "If you target a card that was cast with flashback with Remand, the card will still be exiled.",
+      "cards": [
+        "Remand"
+      ]
+    },
+    {
+      "text": "If you use this card to gain Wall of Deceit's ability to turn itself face down, you will not be able to turn this card face up because it will not have the Morph ability.",
+      "cards": [
+        "Quicksilver Elemental"
+      ]
+    },
+    {
+      "text": "If you use this on an opponent’s spell which has Buyback, you may pay the Buyback cost as you cast it. If you do so, the card will go to its owner’s hand upon resolution. It will not go to your hand, nor to any player’s graveyard.",
+      "cards": [
+        "Spelljack"
+      ]
+    },
+    {
+      "text": "If you want to cast the targeted card, you cast it as part of the resolution of Wrexial's triggered ability. Timing restrictions based on the card's type are ignored. Other restrictions are not (such as \"Cast [this card] only during your end step\").",
+      "cards": [
+        "Wrexial, the Risen Deep"
+      ]
+    },
+    {
+      "text": "If you wish to cast the exiled card, you do so as part of the resolution of Transcendent Dragon’s last ability. You can’t wait to cast it later. Timing permissions based on the card’s type are ignored.",
+      "cards": [
+        "Transcendent Dragon"
+      ]
+    },
+    {
+      "text": "If you wish to cast the target card, you must cast it while Chandra's second ability is resolving. You can't cast it later in the turn.",
+      "cards": [
+        "Chandra, Flame's Catalyst"
+      ]
+    },
+    {
+      "text": "If you wish to cast the target card, you must cast it while Chandra’s last ability is resolving. You can’t cast it later in the turn.",
+      "cards": [
+        "Chandra, Acolyte of Flame"
+      ]
+    },
+    {
+      "text": "If your Commander deck has two commanders, you can only include cards whose own color identities are also found in your commanders' combined color identities. If Falthis and Kediss are your commanders, your deck may contain cards with black and/or red in their color identity, but not cards with green, white, or blue.",
+      "cards": [
+        "Jeska, Thrice Reborn"
+      ]
+    },
+    {
+      "text": "If your Commander deck has two commanders, you can only include cards whose own color identities are also found in your commanders' combined color identities. If Khorvath and Sylvia are your commanders, your deck may contain cards with red and/or white in their color identity, but not blue, black, or green.",
+      "cards": [
+        "Pir, Imaginative Rascal"
+      ]
+    },
+    {
+      "text": "If your opponent discards a creature card while Anafenza is on the battlefield, abilities that function when a card is discarded (such as madness) still work, even though that card never reaches a graveyard. In addition, spells or abilities that check the characteristics of a discarded card (such as Chandra Ablaze's first ability) can find that card in exile.",
+      "cards": [
+        "Anafenza, the Foremost"
+      ]
+    },
+    {
+      "text": "If your tenth permanent enters the battlefield and then a permanent leaves the battlefield immediately afterwards (most likely due to the “Legend Rule” or due to being a creature with 0 toughness), you get the city’s blessing before it leaves the battlefield.",
+      "cards": [
+        "Expel from Orazca"
+      ]
+    },
+    {
+      "text": "If {R}{G} was spent to cast the spell, the token has the extra ability. If something copies the token later, the copy will also have that ability.",
+      "cards": [
+        "Mythos of Illuna"
+      ]
+    },
+    {
+      "text": "In a Two-Headed Giant game, Chandra's first ability causes the opposing team to lose 6 life.",
+      "cards": [
+        "Chandra, Flame's Catalyst"
+      ]
+    },
+    {
+      "text": "In a Two-Headed Giant game, gaining control of a player causes you to gain control of each player on that team.",
+      "cards": [
+        "Secret of Bloodbending"
+      ]
+    },
+    {
+      "text": "In a Two-Headed Giant game, life gained by your teammate won't cause The Destined White Mage's third ability to trigger, even though it caused your team's life total to increase.",
+      "cards": [
+        "The Destined White Mage"
+      ]
+    },
+    {
+      "text": "In a multiplayer game, once an opponent leaves the game, they won’t be considered for such an effect, no matter how many cards they had in their graveyard before leaving the game.",
+      "cards": [
+        "Anticognition"
+      ]
+    },
+    {
+      "text": "In rare cases, a spell or ability might attempt to create a Role token enchanting a permanent that it can't legally enchant (because of an ability like protection from enchantments). In such cases, the Role token isn't created.",
+      "cards": [
+        "Faunsbane Troll"
+      ]
+    },
+    {
+      "text": "In some rare cases, a spell or ability may cause one of these five cards to transform while it's a creature (front face up) on the battlefield. If this happens, the resulting planeswalker won't have any loyalty counters on it and will subsequently be put into its owner's graveyard.",
+      "cards": [
+        "Jace, Vryn's Prodigy // Jace, Telepath Unbound"
+      ]
+    },
+    {
+      "text": "Increasing Vengeance can target (and copy) any instant or sorcery spell you control, not just one with targets.",
+      "cards": [
+        "Increasing Vengeance"
+      ]
+    },
+    {
+      "text": "Isareth's triggered ability goes on the stack without a target. While that ability is resolving, you may pay {X}. When you do, a second ability triggers and you pick a target creature card to return. This is different from abilities that say \"If you do . . .\" in that players may cast spells and activate abilities after mana is paid and the target creature card is chosen, but before that card is returned.",
+      "cards": [
+        "Isareth the Awakener"
+      ]
+    },
+    {
+      "text": "It can make a player lose 0, 1, or 3 life, but never 4.",
+      "cards": [
+        "Necra Sanctuary"
+      ]
+    },
+    {
+      "text": "Khaaaaaaaaaaaannn!'s replacement effect will exile the target creature if it would die this turn for any reason, not just due to lethal damage. (It's still fun to say the line either way.)",
+      "cards": [
+        "Khaaaaaaaaaaaannn!"
+      ]
+    },
+    {
+      "text": "Kindred is a card type that allows noncreature cards to have creature types. For example, Echoes of Eternity is an Eldrazi (although not a creature) while on the battlefield and an Eldrazi card (although not a creature card) in zones other than the battlefield.",
+      "cards": [
+        "Faerie Trickery"
+      ]
+    },
+    {
+      "text": "Lava Coil's replacement effect will exile the target creature if it would die this turn for any reason, not just due to lethal damage. It applies to the target creature even if Lava Coil deals no damage to it (due to a prevention effect).",
+      "cards": [
+        "Lava Coil"
+      ]
+    },
+    {
+      "text": "Madness works independently of why you're discarding the card. You could discard it to pay a cost, because a spell or ability tells you to, or because you have too many cards in your hand during your cleanup step. You can't discard a card with madness just because you want to, though.",
+      "cards": [
+        "Welcome to the Fold"
+      ]
+    },
+    {
+      "text": "Magma Spray's replacement effect will exile the target creature if it would die this turn for any reason, not just due to lethal damage. It applies to the target creature even if Magma Spray deals no damage to it (due to a prevention effect) or Magma Spray deals damage to a different creature (due to a redirection effect).",
+      "cards": [
+        "Magma Spray"
+      ]
+    },
+    {
+      "text": "Memory Lapse has a self-replacement effect that replaces the spell going to the graveyard before any other effect can replace that event. If the spell was cast using flashback, however, flashback will change the spell's destination from its owner's library to exile.",
+      "cards": [
+        "Memory Lapse"
+      ]
+    },
+    {
+      "text": "Morph lets you cast a card face down by paying {3}, and lets you turn the face-down permanent face up any time you have priority by paying its morph cost.",
+      "cards": [
+        "Kheru Spellsnatcher"
+      ]
+    },
+    {
+      "text": "Multiple player-controlling effects that affect the same player overwrite each other. The last one to be created is the one that works.",
+      "cards": [
+        "Secret of Bloodbending"
+      ]
+    },
+    {
+      "text": "Necrotic Wound's replacement effect will exile the target creature if it would die this turn for any reason, not just immediately after Necrotic Wound resolves.",
+      "cards": [
+        "Necrotic Wound"
+      ]
+    },
+    {
+      "text": "Note that the target player searches their library (which may be affected by effects such as that of Stranglehold) and that the card they find is revealed, even though these words aren't included in the ability's reminder text.",
+      "cards": [
+        "Pir, Imaginative Rascal"
+      ]
+    },
+    {
+      "text": "Obliterating Bolt's replacement effect will exile the target creature if it would die this turn for any reason, not just due to lethal damage.",
+      "cards": [
+        "Obliterating Bolt"
+      ]
+    },
+    {
+      "text": "Once the activated ability resolves, it doesn’t matter what happens to Astroquarium or its . . . um . . . cracks. If the creature becomes a 4/4 Shark and then the cracks become completely covered later in the turn, the creature won’t spontaneously become an 8/8 Octopus.",
+      "cards": [
+        "Astroquarium"
+      ]
+    },
+    {
+      "text": "Once the game begins, your two commanders are tracked separately. If you cast one, you won't have to pay an additional {2} the first time you cast the other. A player loses the game after having been dealt 21 damage from any one of them, not from both of them combined.",
+      "cards": [
+        "Jeska, Thrice Reborn"
+      ]
+    },
+    {
+      "text": "Once the game begins, your two commanders are tracked separately. If you cast one, you won't have to pay an additional {2} the first time you cast the other. A player loses the game after having been dealt 21 damage from one of them, not from both of them combined. Command Beacon's effect puts one into your hand from the command zone, not both.",
+      "cards": [
+        "Pir, Imaginative Rascal"
+      ]
+    },
+    {
+      "text": "Once you have the city’s blessing, you have it for the rest of the game, even if you lose control of some or all of your permanents. The city’s blessing isn’t a permanent itself and can’t be removed by any effect.",
+      "cards": [
+        "Expel from Orazca"
+      ]
+    },
+    {
+      "text": "Once you've announced that you're casting a spell or activating an ability, players can't take actions until you've finished doing so. Notably, opponents can't try to destroy or otherwise remove your creatures to stop you from blighting as part of paying the cost of that spell or ability.",
+      "cards": [
+        "Cinder Strike"
+      ]
+    },
+    {
+      "text": "Once you've determined how much damage is excess, Gandalf's Sanction simultaneously deals damage to the creature and to its controller. This damage may be modified by replacement or prevention effects.",
+      "cards": [
+        "Gandalf's Sanction"
+      ]
+    },
+    {
+      "text": "Once you've determined how much damage is excess, Ravenous Tyrannosaurus simultaneously deals damage to the target creature and its controller. This damage may be modified by replacement or prevention effects.",
+      "cards": [
+        "Ravenous Tyrannosaurus"
+      ]
+    },
+    {
+      "text": "Once you've determined that there would be excess damage and how much damage is excess, Megatron simultaneously deals damage to the creature and to that creature's controller, then converts. The damage may be modified by replacement or prevention effects.",
+      "cards": [
+        "Megatron, Tyrant // Megatron, Destructive Force"
+      ]
+    },
+    {
+      "text": "Once you’ve determined how much damage is excess, Flame Spill simultaneously deals damage to the creature and to its controller. This damage may be modified by replacement or prevention effects.",
+      "cards": [
+        "Flame Spill"
+      ]
+    },
+    {
+      "text": "Once you’ve determined how much damage is excess, the creature you control simultaneously deals damage to the creature and to its controller. This damage may be modified by replacement or prevention effects.",
+      "cards": [
+        "Ram Through"
+      ]
+    },
+    {
+      "text": "One permanent that is both white and green will cause the player to be affected by the lose 3 life portion.",
+      "cards": [
+        "Necra Sanctuary"
+      ]
+    },
+    {
+      "text": "Opponents who have left the game aren't counted when determining how many tokens to create.",
+      "cards": [
+        "Impulsivity"
+      ]
+    },
+    {
+      "text": "Other cards and abilities can give a card with devoid a color. If that happens, it's just the new color, not that color and colorless.",
+      "cards": [
+        "Fanged Flames"
+      ]
+    },
+    {
+      "text": "Other cards and abilities can give a card with devoid color. If that happens, it's just the new color, not that color and colorless.",
+      "cards": [
+        "Horribly Awry"
+      ]
+    },
+    {
+      "text": "Permanents phase back in during their controller's untap step, immediately before that player untaps their permanents. Creatures that phase in this way are able to attack and pay a cost of {T} during that turn. If a permanent had counters on it when it phased out, it will have those counters when it phases back in.",
+      "cards": [
+        "Divine Smite"
+      ]
+    },
+    {
+      "text": "Phased out permanents are treated as though they don't exist. They can't be the target of spells or abilities, their static abilities have no effect on the game, their triggered abilities can't trigger, they can't attack or block, and so on.",
+      "cards": [
+        "Divine Smite"
+      ]
+    },
+    {
+      "text": "Phasing out doesn't cause any “leaves the battlefield” abilities to trigger. Similarly, phasing in won't cause any “enters the battlefield” abilities to trigger.",
+      "cards": [
+        "Divine Smite"
+      ]
+    },
+    {
+      "text": "Pigment Storm's replacement effect is a self-replacement effect. It is applied before any other replacement effects that would change the amount of damage dealt to the target creature and its controller.",
+      "cards": [
+        "Pigment Storm"
+      ]
+    },
+    {
+      "text": "Pir's effect can't apply to itself as it's entering the battlefield or to any other permanent entering the battlefield at the same time as it.",
+      "cards": [
+        "Pir, Imaginative Rascal"
+      ]
+    },
+    {
+      "text": "Puncturing Blow’s replacement effect will exile the target creature if it would die this turn for any reason, not just due to lethal damage. It applies to the target creature even if Puncturing Blow deals no damage to it (due to a prevention effect) or Puncturing Blow deals damage to a different creature (due to a redirection effect).",
+      "cards": [
+        "Puncturing Blow"
+      ]
+    },
+    {
+      "text": "Quicksilver Elemental can gain the activated abilities of any creature on the battlefield that you can target with its ability, even if you don't control that creature.",
+      "cards": [
+        "Quicksilver Elemental"
+      ]
+    },
+    {
+      "text": "Quicksilver Elemental gains only activated abilities. It doesn't gain keyword abilities (unless those keyword abilities are activated), triggered abilities, or static abilities.",
+      "cards": [
+        "Quicksilver Elemental"
+      ]
+    },
+    {
+      "text": "Quicksilver Elemental has a rather tricky interaction with Leonin Bola. You can actually unattach your opponent's Bola as part of the cost of activating the Elemental-copied ability.",
+      "cards": [
+        "Quicksilver Elemental"
+      ]
+    },
+    {
+      "text": "Ravenous Tyrannosaurus can't devour creatures entering the battlefield at the same time as it.",
+      "cards": [
+        "Ravenous Tyrannosaurus"
+      ]
+    },
+    {
+      "text": "Regardless of which zone Increasing Confusion is cast from, it puts cards from the top of target player's library into that player's graveyard.",
+      "cards": [
+        "Increasing Confusion"
+      ]
+    },
+    {
+      "text": "Remand can target a spell that can't be countered. That spell won't be countered or returned to its owner's hand, but you'll draw a card.",
+      "cards": [
+        "Remand"
+      ]
+    },
+    {
+      "text": "Revolt abilities don't care why the permanent left the battlefield, who caused it to move, or where it moved to. They're equally satisfied by an artifact you sacrificed to pay a cost, a creature you controlled that was destroyed by Cast Down, or an enchantment you returned to your hand with Cyclonic Rift.",
+      "cards": [
+        "Fatal Push"
+      ]
+    },
+    {
+      "text": "Roles are colorless enchantment tokens. Each one has the Aura and Role subtypes and the enchant creature ability.",
+      "cards": [
+        "Faunsbane Troll"
+      ]
+    },
+    {
+      "text": "Scorching Dragonfire's replacement effect will exile the target creature or planeswalker if it would die this turn for any reason, not just due to lethal damage.",
+      "cards": [
+        "Scorching Dragonfire"
+      ]
+    },
+    {
+      "text": "Scorching Dragonfire's replacement effect will exile the target creature or planeswalker if it would die this turn for any reason, not just due to lethal damage. It applies to the target creature or planeswalker even if Scorching Dragonfire deals no damage to it (most likely due to a prevention effect).",
+      "cards": [
+        "Scorching Dragonfire"
+      ]
+    },
+    {
+      "text": "Scorchmark’s replacement effect will exile the target creature if it would die this turn for any reason, not just due to lethal damage. It applies to the target creature even if Scorchmark deals no damage to it (perhaps due to a prevention effect).",
+      "cards": [
+        "Scorchmark"
+      ]
+    },
+    {
+      "text": "Similarly, an ability of another card that instructs you to \"transform\" one of these cards will cause you to convert it, even if that ability doesn't use the word \"convert.\"",
+      "cards": [
+        "Megatron, Tyrant // Megatron, Destructive Force"
+      ]
+    },
+    {
+      "text": "Since you are using an alternative cost to cast the spell, you can't pay any other alternative costs. You can, however, pay additional costs, such as kicker costs. If the card has any mandatory additional costs, you must pay those.",
+      "cards": [
+        "Impulsivity"
+      ]
+    },
+    {
+      "text": "Since you are using an alternative cost to cast the spell, you can’t pay any other alternative costs. You can, however, pay additional costs, such as kicker costs. If the card has any mandatory additional costs, you must pay those.",
+      "cards": [
+        "Wishing Well"
+      ]
+    },
+    {
+      "text": "Some Equipment creature cards in other sets have reconfigure, a different ability that attaches them to a creature. Reconfigure is not an equip ability, and reconfigure costs are not reduced by Éowyn, Lady of Rohan's last ability. Equip variants or equip abilities with restrictions, like the \"equip Human\" ability of Dúnedain Blade, are still equip abilities, and their costs will be reduced by Éowyn, Lady of Rohan's last ability.",
+      "cards": [
+        "Éowyn, Lady of Rohan"
+      ]
+    },
+    {
+      "text": "Some cards refer to you having a \"full party.\" This is true if the number of creatures in your party is four.",
+      "cards": [
+        "The Destined White Mage"
+      ]
+    },
+    {
+      "text": "Some descend triggered abilities include intervening \"if\" clauses (i.e. \"if you have [four or eight] permanent cards in your graveyard\" in the middle of the ability). Each of these abilities checks your graveyard at the moment it would trigger to see if it does. If you don't have the required number of permanent cards in your graveyard at that time, the ability doesn't trigger at all. If it does trigger, it will check again as it tries to resolve. If you don't have the required number of permanent cards in your graveyard at that time, the ability won't resolve and none of its effects will happen.",
+      "cards": [
+        "Join the Dead"
+      ]
+    },
+    {
+      "text": "Some ferocious abilities that appear on instants and sorceries use the word “instead.” These spells have an upgraded effect if you control a creature with power 4 or greater as they resolve. For these, you only get the upgraded effect, not both effects.",
+      "cards": [
+        "Stubborn Denial"
+      ]
+    },
+    {
+      "text": "Some spells and abilities that create Role tokens require targets. If each target chosen is an illegal target as that spell or ability tries to resolve, it won't resolve. The Role token won't be created.",
+      "cards": [
+        "Faunsbane Troll"
+      ]
+    },
+    {
+      "text": "Spells can only be cast for their sneak costs any time you could play an instant during the declare blockers step on your turn (after your opponent has decided whether to block).",
+      "cards": [
+        "Karai, Future of the Foot"
+      ]
+    },
+    {
+      "text": "The Destined White Mage's second ability triggers just once for each life-gaining event, whether it's 1 life from Al Bhed Salvagers or 3 life from Balamb T-Rexaur.",
+      "cards": [
+        "The Destined White Mage"
+      ]
+    },
+    {
+      "text": "The abilities of the Mythos check what colors of mana were spent to cast the spell. It's not an alternative cost to cast the spell.",
+      "cards": [
+        "Mythos of Illuna"
+      ]
+    },
+    {
+      "text": "The ability checks what mana was actually spent to cast a spell. If an effect allows you to spend mana \"as though it were mana\" of any color or type, that allows you to spend mana you couldn't otherwise spend, but it doesn't change what mana you spent to cast the spell.",
+      "cards": [
+        "Mythos of Illuna"
+      ]
+    },
+    {
+      "text": "The activated ability of Jace, Vryn's Prodigy checks to see if there are five or more cards in your graveyard after you discard a card. Putting a fifth card into your graveyard at other times won't cause Jace to be exiled, nor will Jace entering the battlefield while there are five or more cards in your graveyard.",
+      "cards": [
+        "Jace, Vryn's Prodigy // Jace, Telepath Unbound"
+      ]
+    },
+    {
+      "text": "The back face of a double-faced card (in the case of Magic Origins, the planeswalker face) can't be cast.",
+      "cards": [
+        "Jace, Vryn's Prodigy // Jace, Telepath Unbound"
+      ]
+    },
+    {
+      "text": "The back face of a double-faced card doesn't have a mana cost. A double-faced permanent with its back face up has a mana value equal to the mana value of its front face. Each back face has a color indicator that defines its color.",
+      "cards": [
+        "Jace, Vryn's Prodigy // Jace, Telepath Unbound"
+      ]
+    },
+    {
+      "text": "The card does not go to the graveyard before being exiled.",
+      "cards": [
+        "Dissipate"
+      ]
+    },
+    {
+      "text": "The card is exiled only if it's cast from the graveyard and put back into the graveyard (either by resolving or being countered). If, at any time, the card goes to a hidden zone (such as your hand or your library), the effect loses track of the card. It won't be exiled, even if that card is put into your graveyard later that turn.",
+      "cards": [
+        "Jace, Vryn's Prodigy // Jace, Telepath Unbound"
+      ]
+    },
+    {
+      "text": "The card is put onto the battlefield, but any effects that check if the original card was \"cast from your hand\" will not trigger or otherwise consider the card to have been cast from your hand. The card was put onto the battlefield by the effect of Desertion instead.",
+      "cards": [
+        "Desertion"
+      ]
+    },
+    {
+      "text": "The choice of where to put the creature is made on resolution.",
+      "cards": [
+        "Ether Well"
+      ]
+    },
+    {
+      "text": "The convert keyword action functions the same way as the transform keyword action found on some other cards; to convert a permanent on the battlefield, turn it over so that its other face is up.",
+      "cards": [
+        "Megatron, Tyrant // Megatron, Destructive Force"
+      ]
+    },
+    {
+      "text": "The copy of the card with cipher is created in and cast from exile.",
+      "cards": [
+        "Arcane Heist"
+      ]
+    },
+    {
+      "text": "The cost is an alternative cost, so it can't be combined with any other alternative costs. It can be combined with any applicable additional costs.",
+      "cards": [
+        "Megatron, Tyrant // Megatron, Destructive Force"
+      ]
+    },
+    {
+      "text": "The cost reduction applies only to generic mana in the total cost of spells you cast from your graveyard.",
+      "cards": [
+        "Emet-Selch of the Third Seat"
+      ]
+    },
+    {
+      "text": "The creature Mawloc fights will be exiled instead of going to the graveyard if it would die on the same turn for any reason, not just because of the damage from fighting Mawloc. This is true even if Mawloc has left the battlefield by that time.",
+      "cards": [
+        "Mawloc"
+      ]
+    },
+    {
+      "text": "The creature either gets +1/+1 or +5/+5, never +6/+6.",
+      "cards": [
+        "Ana Sanctuary"
+      ]
+    },
+    {
+      "text": "The creature you choose to put -1/-1 counters on doesn't have to have enough toughness to survive the process. For example, if you blight 2, you can choose to put the counters on a 1/1 creature you control.",
+      "cards": [
+        "Cinder Strike"
+      ]
+    },
+    {
+      "text": "The damaged creature will be exiled even if Nine-Ringed Bo isn't on the battlefield when that creature would be put into a graveyard.",
+      "cards": [
+        "Nine-Ringed Bo"
+      ]
+    },
+    {
+      "text": "The effect of Genemorph Imago’s landfall ability will overwrite any previous effects that set the creature’s power and toughness to specific values. Effects that otherwise modify the target creature’s power and toughness will still apply no matter when they took effect. The same is true for +1/+1 counters.",
+      "cards": [
+        "Genemorph Imago"
+      ]
+    },
+    {
+      "text": "The exiled card with cipher grants a triggered ability to the creature it’s encoded on. If that creature loses that ability and subsequently deals combat damage to a player, the triggered ability won’t trigger. However, the exiled card will continue to be encoded on that creature.",
+      "cards": [
+        "Arcane Heist"
+      ]
+    },
+    {
+      "text": "The face-down spell has no mana cost and has a mana value of 0. When you cast a face-down spell, put it on the stack face down so no other player knows what it is, and pay {3}. This is an alternative cost.",
+      "cards": [
+        "Kheru Spellsnatcher"
+      ]
+    },
+    {
+      "text": "The game starts with no monarch. As a player becomes the monarch, the current monarch (if any) ceases being the monarch. There is never more than one monarch at a time.",
+      "cards": [
+        "Court of Ardenvale"
+      ]
+    },
+    {
+      "text": "The granted abilities effectively use \"this permanent,\" rather than \"[that card's name],\" so you treat the abilities as if they were printed on Quicksilver Elemental. For example, you treat an ability that says \"Sacrifice a creature: Nantuko Husk gets +2/+2 until end of turn\" as \"Sacrifice a creature: Quicksilver Elemental gets +2/+2 until end of turn.\"",
+      "cards": [
+        "Quicksilver Elemental"
+      ]
+    },
+    {
+      "text": "The instant or sorcery card is cast from your graveyard, not your hand. You choose modes, pay additional costs, choose targets, etc. for the spell as normal when casting it. Any X in the mana cost will be 0. Alternative costs can’t be paid.",
+      "cards": [
+        "Sins of the Past"
+      ]
+    },
+    {
+      "text": "The instant or sorcery card never gets put back into your graveyard, even if it’s countered. You can’t cast it more than once.",
+      "cards": [
+        "Sins of the Past"
+      ]
+    },
+    {
+      "text": "The instant or sorcery card you target must have mana value less than or equal to Dreadhorde Arcanist's power immediately after Dreadhorde Arcanist has attacked. Any other abilities that trigger when creatures you control attack won't have resolved yet.",
+      "cards": [
+        "Dreadhorde Arcanist"
+      ]
+    },
+    {
+      "text": "The last mode can target delayed triggered abilities. Notably, it can target the delayed triggered ability that exiles an unearthed permanent at the beginning of the next end step. If that delayed triggered ability is countered, the unearthed permanent remains on the battlefield indefinitely. It will still be exiled, however, if it would die or otherwise leave the battlefield for any other reason.",
+      "cards": [
+        "Defabricate"
+      ]
+    },
+    {
+      "text": "The mana value of a converted permanent on the battlefield is equal to the mana value of the card's front face, no matter which face is up.",
+      "cards": [
+        "Megatron, Tyrant // Megatron, Destructive Force"
+      ]
+    },
+    {
+      "text": "The mana value of a double-faced card not on the battlefield is the mana value of its front face.",
+      "cards": [
+        "Jace, Vryn's Prodigy // Jace, Telepath Unbound"
+      ]
+    },
+    {
+      "text": "The mana value of a spell doesn't change if its controller paid an alternative cost (such as an evoke cost) to cast it.",
+      "cards": [
+        "Horribly Awry"
+      ]
+    },
+    {
+      "text": "The phrase \"if it's night\" refers to the day or night designation the game can have. It does not refer to whether or not it's dark outside as you play the game.",
+      "cards": [
+        "Olivia's Midnight Ambush"
+      ]
+    },
+    {
+      "text": "The player discards 2 cards or 3 cards, not 5 cards.",
+      "cards": [
+        "Bog Down"
+      ]
+    },
+    {
+      "text": "The player you're controlling is still the active player during that turn.",
+      "cards": [
+        "Secret of Bloodbending"
+      ]
+    },
+    {
+      "text": "The replacement effect from Agate Assault’s first mode will exile the target creature if it would die this turn for any reason, not just due to lethal damage.",
+      "cards": [
+        "Agate Assault"
+      ]
+    },
+    {
+      "text": "The replacement effect from Ob Nixilis’s Cruelty will exile the target creature if it would die this turn for any reason, not just immediately after Ob Nixilis’s Cruelty resolves.",
+      "cards": [
+        "Ob Nixilis's Cruelty"
+      ]
+    },
+    {
+      "text": "The replacement effect from Suplex's first mode will exile the target creature if it would die this turn for any reason, not just due to lethal damage.",
+      "cards": [
+        "Suplex"
+      ]
+    },
+    {
+      "text": "The replacement effect of Bot Bashing Time will exile the target creature if it would die this turn for any reason, not just due to lethal damage.",
+      "cards": [
+        "Bot Bashing Time"
+      ]
+    },
+    {
+      "text": "The replacement effect of Fanged Flames will exile the target creature or planeswalker if it would die this turn for any reason, not just due to lethal damage.",
+      "cards": [
+        "Fanged Flames"
+      ]
+    },
+    {
+      "text": "The replacement effect of Reduce to Ashes will exile the target creature if it would die this turn for any reason, not just due to lethal damage.",
+      "cards": [
+        "Reduce to Ashes"
+      ]
+    },
+    {
+      "text": "The second ability represented by the \"partner with [name]\" keyword modifies the rules for deck construction in the Commander variant and has no function outside of that variant. If a legendary creature card with \"partner with [name]\" is designated as your commander, the named legendary creature card can also be designated as your commander. For more information on the Commander variant, please visit Wizards.com/Commander.",
+      "cards": [
+        "Pir, Imaginative Rascal"
+      ]
+    },
+    {
+      "text": "The second mode will exile the target creature or planeswalker if it would be put into the graveyard this turn for any reason, not just due to lethal damage. The exile effect applies to that permanent even if Brutal Expulsion deals no damage to it (due to a prevention effect) or Brutal Expulsion deals damage to a different creature or planeswalker (due to a redirection effect).",
+      "cards": [
+        "Brutal Expulsion"
+      ]
+    },
+    {
+      "text": "The spell with cipher is encoded on the creature as part of that spell’s resolution, just after the spell’s other effects. That card goes directly from the stack to exile. It never goes to the graveyard.",
+      "cards": [
+        "Arcane Heist"
+      ]
+    },
+    {
+      "text": "The targeted player chooses which attacking creature(s) to sacrifice as Dispense Justice resolves.",
+      "cards": [
+        "Dispense Justice"
+      ]
+    },
+    {
+      "text": "The token copies exactly what is printed on the permanent and nothing else (unless that permanent is copying something else or is a token; see below). It doesn't copy whether that permanent is tapped or untapped, whether it has any counters on it or Auras and/or Equipment attached to it, or any non-copy effects that changed its power, toughness, types, color, and so on.",
+      "cards": [
+        "Mythos of Illuna"
+      ]
+    },
+    {
+      "text": "The token copies exactly what was printed on the original creature and nothing else (unless that permanent is copying something else or is a token; see below). It doesn't copy whether that creature has any counters on it or Auras and/or Equipment attached to it, or any non-copy effects that changed its power, toughness, types, color, and so on. Notably, it doesn't copy any effects that may have turned a noncreature permanent into a creature. If the token isn't a creature as it enters the battlefield, it won't be attacking.",
+      "cards": [
+        "Runo Stromkirk // Krothuss, Lord of the Deep"
+      ]
+    },
+    {
+      "text": "The tokens copy only what's on the original card. Effects that modified that creature when it was previously on the battlefield won't be copied.",
+      "cards": [
+        "Impulsivity"
+      ]
+    },
+    {
+      "text": "The toughness of the creature is checked only as Welcome to the Fold resolves. It doesn't matter if it has higher toughness as you cast Welcome to the Fold, or if its toughness becomes higher after Welcome to the Fold has resolved.",
+      "cards": [
+        "Welcome to the Fold"
+      ]
+    },
+    {
+      "text": "The triggered ability of the \"partner with\" keyword still triggers in a Commander game. If your other commander has somehow ended up in your library, you can find it. You can also target another player who might have that card in their library.",
+      "cards": [
+        "Pir, Imaginative Rascal"
+      ]
+    },
+    {
+      "text": "The triggered ability that checks to see if X is 5 or greater refers to the value of X that was chosen as the spell was cast, which may be different from the number of counters it entered with if there are replacement effects involved. This is also true for any other ability that it has which refers to X and triggers when it enters the battlefield.",
+      "cards": [
+        "Mawloc"
+      ]
+    },
+    {
+      "text": "The value of X is determined only as the undergrowth ability resolves. If the number of creature cards in your graveyard changes later in the turn, the target creature is unaffected.",
+      "cards": [
+        "Necrotic Wound"
+      ]
+    },
+    {
+      "text": "There are two inherent triggered abilities associated with being the monarch. These triggered abilities have no source and are controlled by the player who was the monarch at the time the abilities triggered. The full texts of these abilities are \"At the beginning of the monarch's end step, that player draws a card\" and \"Whenever a creature deals combat damage to the monarch, its controller becomes the monarch.\"",
+      "cards": [
+        "Court of Ardenvale"
+      ]
+    },
+    {
+      "text": "This cards was originally printed with the \"tribal\" card type. That card type has been replaced with \"kindred\". This change does not affect the gameplay function of this card.",
+      "cards": [
+        "Faerie Trickery"
+      ]
+    },
+    {
+      "text": "This spell can be used on a spell cast using Flashback.",
+      "cards": [
+        "Spelljack"
+      ]
+    },
+    {
+      "text": "This spell includes a replacement effect. If the target is an artifact or creature spell, it never goes to the graveyard.",
+      "cards": [
+        "Desertion"
+      ]
+    },
+    {
+      "text": "To determine \"the number of creatures in your party,\" check whether you control a Cleric, whether you control a Rogue, whether you control a Warrior, and whether you control a Wizard. The number is the total number of those checks to which you answered yes. Each creature you control can be counted for only one of those checks.",
+      "cards": [
+        "The Destined White Mage"
+      ]
+    },
+    {
+      "text": "To determine the total cost of a spell, start with the mana cost or alternative cost (such as a More Than Meets the Eye cost) you're paying, add any cost increases, then apply any cost reductions. The mana value of a spell cast using More Than Meets the Eye is determined by the mana cost on the front face of the card, no matter what the total cost to cast the spell was.",
+      "cards": [
+        "Megatron, Tyrant // Megatron, Destructive Force"
+      ]
+    },
+    {
+      "text": "To determine the total cost of a spell, start with the mana cost or alternative cost (such as a madness cost) you're paying, add any cost increases, then apply any cost reductions. The mana value of the spell is determined by only its mana cost, no matter what the total cost to cast that spell was.",
+      "cards": [
+        "Welcome to the Fold"
+      ]
+    },
+    {
+      "text": "To determine the total cost of a spell, start with the mana cost or alternative cost you're paying (such as a flashback cost), add any cost increases (such as kicker costs), then apply any cost reductions (such as that of Emet-Selch of the Third Seat's first ability). The mana value of the spell is determined by only its mana cost, no matter what the total cost to cast that spell was.",
+      "cards": [
+        "Emet-Selch of the Third Seat"
+      ]
+    },
+    {
+      "text": "To determine the total cost of a spell, start with the mana cost or alternative cost you're paying, add any cost increases, then apply any cost reductions (such as that of The Dawning Archaic's first ability). The mana value of the spell is determined by only its mana cost, no matter what the total cost to cast that spell was.",
+      "cards": [
+        "The Dawning Archaic"
+      ]
+    },
+    {
+      "text": "To determine the total cost of a spell, start with the mana cost or alternative cost you're paying, add any cost increases, then apply any cost reductions (such as that of Wilt in the Heat's first ability). The mana value of the spell is determined by only its mana cost, no matter what the total cost to cast that spell was.",
+      "cards": [
+        "Wilt in the Heat"
+      ]
+    },
+    {
+      "text": "To double the number of +1/+1 counters on a creature, put a number of +1/+1 counters on it equal to the number it already has. Other cards that interact with putting counters on it will interact with this effect accordingly.",
+      "cards": [
+        "Scythecat Cub"
+      ]
+    },
+    {
+      "text": "To have two commanders, both must have the partner ability (featured in the Magic: The Gathering—Commander™ (2016 Edition) set) or corresponding \"partner with\" abilities as the game begins. A creature with a \"partner with\" ability can't partner with any creature other than its designated partner. Losing a partner ability during the game doesn't cause either to cease to be your commander.",
+      "cards": [
+        "Pir, Imaginative Rascal"
+      ]
+    },
+    {
+      "text": "To have two commanders, both must have the partner ability as the game begins. Losing the ability during the game doesn't cause either to cease to be your commander.",
+      "cards": [
+        "Jeska, Thrice Reborn"
+      ]
+    },
+    {
+      "text": "Tokens that leave the battlefield will satisfy a revolt ability.",
+      "cards": [
+        "Fatal Push"
+      ]
+    },
+    {
+      "text": "Torch the Tower's last replacement effect will exile the target permanent if it would die this turn for any reason, not just due to lethal damage or having 0 loyalty.",
+      "cards": [
+        "Torch the Tower"
+      ]
+    },
+    {
+      "text": "Triggered abilities use the word \"when,\" \"whenever,\" or \"at.\" They're often written as \"[Trigger condition], [effect].\"",
+      "cards": [
+        "Defabricate"
+      ]
+    },
+    {
+      "text": "Turn-based actions and special actions like the normal card draw, combat damage, or turning a face-down creature face up can't be targeted. Mana abilities also can't be targeted.",
+      "cards": [
+        "Defabricate"
+      ]
+    },
+    {
+      "text": "Unearth grants haste to the permanent that's returned to the battlefield (even if it's not a creature card). However, neither of the \"exile\" abilities is granted to that permanent. If that permanent loses all its abilities, it will still be exiled at the beginning of the next end step, and if it would leave the battlefield, it is still exiled instead.",
+      "cards": [
+        "Meticulous Excavation"
+      ]
+    },
+    {
+      "text": "When Increasing Vengeance resolves, it creates one or two copies of a spell. You control each of the copies. Those copies are created on the stack, so they're not “cast.” Abilities that trigger when a player casts a spell won't trigger. The copies will then resolve like normal spells, after players get a chance to cast spells and activate abilities.",
+      "cards": [
+        "Increasing Vengeance"
+      ]
+    },
+    {
+      "text": "When the spell resolves, it enters the battlefield as a 2/2 creature with no name, mana cost, creature types, or abilities. It's colorless and has a mana value of 0. Other effects that apply to the creature can still grant it any of these characteristics.",
+      "cards": [
+        "Kheru Spellsnatcher"
+      ]
+    },
+    {
+      "text": "When you cast a spell using its More Than Meets the Eye ability, the card is put onto the stack with its back face up. The resulting spell has all characteristics of that face.",
+      "cards": [
+        "Megatron, Tyrant // Megatron, Destructive Force"
+      ]
+    },
+    {
+      "text": "Whether or not you control the correct artifacts is determined when the ability resolves.",
+      "cards": [
+        "Crown of Empires"
+      ]
+    },
+    {
+      "text": "Whether you control a Huatli planeswalker is checked only as Huatli’s Spurring resolves. The creature’s power won’t change later in the turn if Huatli leaves or comes under your control.",
+      "cards": [
+        "Huatli's Spurring"
+      ]
+    },
+    {
+      "text": "Whether you control a creature named Bogbrew Witch is checked only as the triggered ability resolves. How the target creature is affected won’t change if you gain or lose control of all your Bogbrew Witches later in the turn.",
+      "cards": [
+        "Festering Newt"
+      ]
+    },
+    {
+      "text": "Whether you control an appropriate planeswalker is checked only as the spell resolves.",
+      "cards": [
+        "Gideon's Triumph"
+      ]
+    },
+    {
+      "text": "While Anafenza is on the battlefield, abilities that trigger whenever a nontoken creature your opponent owns dies won't trigger, as that card will never reach that player's graveyard. (Token creatures will still go to the graveyard briefly before ceasing to exist.)",
+      "cards": [
+        "Anafenza, the Foremost"
+      ]
+    },
+    {
+      "text": "While controlling another player, you also continue to make your own choices and decisions.",
+      "cards": [
+        "Secret of Bloodbending"
+      ]
+    },
+    {
+      "text": "While controlling another player, you can see all cards in the game that player can see. This includes cards in that player's hand, face-down cards that player controls, and any cards in that player's library the player may look at.",
+      "cards": [
+        "Secret of Bloodbending"
+      ]
+    },
+    {
+      "text": "While controlling another player, you make all choices and decisions that player is allowed to make or is told to make. This includes choices about what spells to cast or what abilities to activate, as well as any decisions called for by triggered abilities or for any other reason.",
+      "cards": [
+        "Secret of Bloodbending"
+      ]
+    },
+    {
+      "text": "While it appears only on cards that already have other card types, kindred is a card type and will be counted by effects that refer to the number of card types among cards in a zone.",
+      "cards": [
+        "Faerie Trickery"
+      ]
+    },
+    {
+      "text": "While it's a creature, the Vehicle has its printed power and toughness.",
+      "cards": [
+        "Megatron, Tyrant // Megatron, Destructive Force"
+      ]
+    },
+    {
+      "text": "You also can't make any choices or decisions for the player that would be called for by the tournament rules (such as whether to take an intentional draw or whether to call a judge).",
+      "cards": [
+        "Secret of Bloodbending"
+      ]
+    },
+    {
+      "text": "You can activate one of the planeswalker's loyalty abilities the turn it enters the battlefield. However, you may do so only during one of your main phases when the stack is empty. For example, if the planeswalker enters the battlefield during combat, there will be an opportunity for your opponent to remove it before you can activate one of its abilities.",
+      "cards": [
+        "Jace, Vryn's Prodigy // Jace, Telepath Unbound"
+      ]
+    },
+    {
+      "text": "You can activate the ability more than once, collecting abilities from multiple creatures (or the same creature more than once).",
+      "cards": [
+        "Quicksilver Elemental"
+      ]
+    },
+    {
+      "text": "You can choose only a creature to encode the card onto.",
+      "cards": [
+        "Arcane Heist"
+      ]
+    },
+    {
+      "text": "You can choose two commanders with partner that are the same color or colors. In Commander Draft, you can even choose two of the same commander with partner if you drafted them. If you do this, make sure you keep the number of times you've cast each from the command zone clear for \"commander tax\" purposes.",
+      "cards": [
+        "Jeska, Thrice Reborn"
+      ]
+    },
+    {
+      "text": "You can control two of this permanent, one front-face up and the other back-face up, at the same time.",
+      "cards": [
+        "Jace, Vryn's Prodigy // Jace, Telepath Unbound"
+      ]
+    },
+    {
+      "text": "You can exile cards to pay only for generic mana, and you can't exile more cards than the generic mana requirement of a spell with delve. For example, you can't exile more than six cards from your graveyard to cast Sorcerous Squall unless an effect has increased its cost.",
+      "cards": [
+        "Sorcerous Squall"
+      ]
+    },
+    {
+      "text": "You can tap any untapped creature or artifact you control to pay a waterbend cost, even one you haven't controlled continuously since the beginning of your most recent turn.",
+      "cards": [
+        "Secret of Bloodbending"
+      ]
+    },
+    {
+      "text": "You can target a spell you control with Kheru Spellsnatcher's triggered ability. This will give you the ability to cast the card later without paying its mana cost.",
+      "cards": [
+        "Kheru Spellsnatcher"
+      ]
+    },
+    {
+      "text": "You can use any kind of sticker to cover the cracks in Astroquarium’s art, not just art stickers. Name, ability, and power and toughness stickers will function no matter where they are physically positioned.",
+      "cards": [
+        "Astroquarium"
+      ]
+    },
+    {
+      "text": "You can use only the affected player's resources (cards, mana, and so on) to pay costs for that player; you can't use your own. Similarly, you can use the affected player's resources only to pay that player's costs; you can't spend them on your costs.",
+      "cards": [
+        "Secret of Bloodbending"
+      ]
+    },
+    {
+      "text": "You can't choose to pay any additional costs for the copies. However, effects based on any additional costs that were paid for the original spell are copied as though those same costs were paid for the copies too. For example, if you sacrifice a 3/3 creature to cast Fling and then copy it with Increasing Vengeance, the copies of Fling will also deal 3 damage to its target.",
+      "cards": [
+        "Increasing Vengeance"
+      ]
+    },
+    {
+      "text": "You can't make any illegal decisions or illegal choices—you can't do anything that player couldn't do. You can't make choices or decisions for that player that aren't called for by the game rules or by any cards, permanents, spells, abilities, and so on. If an effect causes another player to make decisions that the affected player would normally make (such as Master Warcraft does), that effect takes precedence. In other words, if the affected player wouldn't make a decision, you wouldn't make that decision on that player's behalf.",
+      "cards": [
+        "Secret of Bloodbending"
+      ]
+    },
+    {
+      "text": "You can't make the affected player concede. That player may choose to concede at any time, even while you're controlling that player.",
+      "cards": [
+        "Secret of Bloodbending"
+      ]
+    },
+    {
+      "text": "You can’t reveal more than one Dragon card to multiply the bonus. There is also no additional benefit for both revealing a Dragon card as an additional cost and controlling a Dragon as you cast the spell.",
+      "cards": [
+        "Silumgar's Scorn"
+      ]
+    },
+    {
+      "text": "You cast the card during the resolution of the enters-the-battlefield ability, not later in the turn. If it's a sorcery card, ignore the timing restrictions based on it being a sorcery card. Other timing restrictions, such as \"Cast [this card] only during combat,\" must be followed.",
+      "cards": [
+        "Goblin Dark-Dwellers"
+      ]
+    },
+    {
+      "text": "You cast the copy of the card with cipher during the resolution of the triggered ability. Ignore timing restrictions based on the card’s type.",
+      "cards": [
+        "Arcane Heist"
+      ]
+    },
+    {
+      "text": "You cast the instant or sorcery while Seifer Almasy's last ability is resolving and still on the stack. You can't wait to cast it later in the turn. Timing restrictions based on the card's type are ignored.",
+      "cards": [
+        "Seifer Almasy"
+      ]
+    },
+    {
+      "text": "You cast the instant or sorcery while the ability is resolving and still on the stack. You can’t wait to cast it later in the turn. Timing restrictions based on the card’s type are ignored.",
+      "cards": [
+        "Wishing Well"
+      ]
+    },
+    {
+      "text": "You cast the spell while Daring Waverider’s ability is resolving and still on the stack. You can’t wait to cast it later in the turn.",
+      "cards": [
+        "Daring Waverider"
+      ]
+    },
+    {
+      "text": "You cast the spell while The Dawning Archaic's last ability is resolving and still on the stack. You can't wait to cast it later in the turn. Timing restrictions based on the card's types are ignored. If you cast a spell \"without paying its mana cost,\" you can't choose to cast it for any alternative costs. You can, however, pay additional costs. If the spell has any mandatory additional costs, you must pay those to cast the spell.",
+      "cards": [
+        "The Dawning Archaic"
+      ]
+    },
+    {
+      "text": "You choose the creature as the spell resolves. The cipher ability doesn’t target that creature.",
+      "cards": [
+        "Arcane Heist"
+      ]
+    },
+    {
+      "text": "You choose the target when you play Whirlpool Whelm, not when you clash.",
+      "cards": [
+        "Whirlpool Whelm"
+      ]
+    },
+    {
+      "text": "You choose whether or not to cast the target instant or sorcery card as the reflexive triggered ability resolves. If you do, you do so as part of the resolution of the triggered ability. You can't wait to cast it later in the turn. Timing restrictions based on the card's type are ignored.",
+      "cards": [
+        "Halo Forager"
+      ]
+    },
+    {
+      "text": "You choose whether to cast the target card while Emet-Selch of the Third Seat's second ability is still on the stack. You can't wait to cast it later in the turn. Timing restrictions based on the card's type are ignored.",
+      "cards": [
+        "Emet-Selch of the Third Seat"
+      ]
+    },
+    {
+      "text": "You choose whether to cast the target instant or sorcery card as Arcane Heist resolves. If you do, you do so as part of the resolution of Arcane Heist. You can’t wait to cast it later in the turn. Timing restrictions based on the card’s types are ignored.",
+      "cards": [
+        "Arcane Heist"
+      ]
+    },
+    {
+      "text": "You choose whether to cast the target instant or sorcery card as Quistis Trepe's triggered ability resolves. If you do, you do so as part of the resolution of that ability. You can't wait to cast it later in the turn. Timing restrictions based on the card's types are ignored.",
+      "cards": [
+        "Quistis Trepe"
+      ]
+    },
+    {
+      "text": "You choose which opponent or opposing planeswalker the token is attacking as you put it onto the battlefield. It doesn't have to be the same player or planeswalker Krothuss, Lord of the Deep is attacking.",
+      "cards": [
+        "Runo Stromkirk // Krothuss, Lord of the Deep"
+      ]
+    },
+    {
+      "text": "You may choose to target a creature that has mana value greater than 3 even if no player has three of more poison counters.",
+      "cards": [
+        "Anoint with Affliction"
+      ]
+    },
+    {
+      "text": "You may target zero cards in your graveyard and still shuffle your library.",
+      "cards": [
+        "Devious Cover-Up"
+      ]
+    },
+    {
+      "text": "You must cast the spell as Ogre Battlecaster's triggered ability resolves. You can't wait and cast it later.",
+      "cards": [
+        "Ogre Battlecaster"
+      ]
+    },
+    {
+      "text": "You must choose two targets as you cast Searing Blaze: a player and a creature that player controls. If you can't (because there are no creatures on the battlefield, perhaps), then you can't cast the spell.",
+      "cards": [
+        "Searing Blaze"
+      ]
+    },
+    {
+      "text": "You must ensure that your face-down spells and permanents can easily be differentiated from each other. You're not allowed to mix up the cards that represent them on the battlefield in order to confuse other players. The order they entered the battlefield should remain clear. Common methods for doing this include using markers or dice, or simply placing them in order on the battlefield.",
+      "cards": [
+        "Kheru Spellsnatcher"
+      ]
+    },
+    {
+      "text": "You must pay all costs and follow all normal timing rules for cards cast with Vohar, Vodalian Desecrator's last ability.",
+      "cards": [
+        "Vohar, Vodalian Desecrator"
+      ]
+    },
+    {
+      "text": "You must pay the costs for the spell you wish to cast with Chandra's second ability. If that spell has any alternative costs, you may pay those.",
+      "cards": [
+        "Chandra, Flame's Catalyst"
+      ]
+    },
+    {
+      "text": "You must pay the costs for the spell you wish to cast with Chandra’s last ability. If that spell has any alternative costs, you may pay those.",
+      "cards": [
+        "Chandra, Acolyte of Flame"
+      ]
+    },
+    {
+      "text": "You must still pay the mana cost of the target instant in your graveyard to cast it using Toshiro’s ability.",
+      "cards": [
+        "Toshiro Umezawa"
+      ]
+    },
+    {
+      "text": "You only control the player. You don't control any of that player's permanents, spells, or abilities.",
+      "cards": [
+        "Secret of Bloodbending"
+      ]
+    },
+    {
+      "text": "Éowyn, Lady of Rohan's last ability reduces only the amount of generic mana in equip abilities. For example, it will reduce an equip cost of {1} to {0}, but it will have no effect on an equip cost of {G}.",
+      "cards": [
+        "Éowyn, Lady of Rohan"
+      ]
+    },
+    {
+      "text": "“Flashback [cost]” means “You may cast this card from your graveyard by paying [cost] rather than paying its mana cost” and “If the flashback cost was paid, exile this card instead of putting it anywhere else any time it would leave the stack.”",
+      "cards": [
+        "Increasing Vengeance"
+      ]
+    }
+  ]
+}

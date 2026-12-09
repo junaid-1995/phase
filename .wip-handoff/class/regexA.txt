@@ -1,0 +1,1 @@
+\btarget [^.]*\.\s*([^.—]*— )?(If [^,.]*, )?[^.]*(\bthat (card|player|creature|permanent|artifact|land|spell|opponent)\b[^.]*\binstead\b|\binstead\b[^.]*\bthat (card|player|creature|permanent|artifact|land|spell|opponent)\b)

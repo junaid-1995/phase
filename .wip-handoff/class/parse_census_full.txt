@@ -1,0 +1,5 @@
+bare_ParentTarget: 130 nodes
+bare_ParentTargetController: 6 nodes -> ['burn the impure', 'devour intellect', 'gruesome discovery', 'rest for the weary', 'vengeance mission', 'whispers of emrakul']
+composite: 3 nodes -> ['dispense justice', 'stitch together', 'to the slaughter']
+hidden_slot: 1 nodes -> ['divine resilience']
+no_target: 4 nodes -> ["archmage's newt", 'flare of faith', 'genemorph imago', 'sadistic sacrament']
