@@ -1,0 +1,8 @@
+phase-fit record ar11941r1 (address-review for PR #11941)
+START_SHA=2360d9e1bd (maintainer fixup), REVIEWED_HEAD=4b402c7c48. Worktree ../phase-pr11941. Owner chose review first (relay 2026-12-09 09:29Z).
+Scouts skipped (not a gate; fix batch on known diff).
+1. Planner r1 dispatched.
+2. Planner r1: F1 fix (nonland typed inner filter), F2 fix (AR sweep to live Oracle), F3 record, CodeRabbit fix (paused sacrifice completion extends chain set). 10 paths. Plan review r1 dispatched.
+3. Plan review r1: behavior 0, text 3 (T1 Class route, T2 pkg name, T3 seam census), machinery 0. Applied by orchestrator -> plan-final.md (also fixed test target names integration_2/5). Pre-existing lead: parse_milled_this_way_count drops nonland (The Wise Mothman) — to triage.
+4. Pre-existing triage (Wise Mothman): X parses to EventContextAmount on a batched Milled trigger whose valid_card is Typed{Card, Non(Land)}, so the count is already narrowed by the trigger filter; parse_milled_this_way_count is not on this path. Dropped.
+5. Executor r1 dispatched (shared CARGO_TARGET_DIR main target).

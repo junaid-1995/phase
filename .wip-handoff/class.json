@@ -1,0 +1,144 @@
+{
+  "version": "5.3.0+20261129",
+  "regex": "(play|cast) the exiled ([a-z]+ )?card (this turn|until (the )?end of turn)",
+  "keyword": "",
+  "add": [],
+  "drop": [],
+  "count": 7,
+  "cards": [
+    "Advanced Reconstruction",
+    "Black Widow, Super Spy",
+    "Expressive Iteration",
+    "Feral Encounter",
+    "Florian, Voldaren Scion",
+    "Nahiri's Warcrafting",
+    "Reno and Rude"
+  ],
+  "masked_only": [],
+  "rejected_add": [],
+  "rejected_drop": [],
+  "keyword_missing": [],
+  "rulings": [
+    {
+      "text": "You pay all costs and follow all timing rules for cards played this way. For example, if the exiled card is a land card, you may play it only during your main phase while the stack is empty and only if you have an available land play remaining.",
+      "cards": [
+        "Advanced Reconstruction",
+        "Reno and Rude"
+      ]
+    },
+    {
+      "text": "A creature has been dealt excess damage if Nahiri's Warcrafting deals more damage to it than the minimum amount of damage required to be lethal damage. In most cases, this means damage greater than the creature's toughness, but consider any damage that was already dealt to it that turn.",
+      "cards": [
+        "Nahiri's Warcrafting"
+      ]
+    },
+    {
+      "text": "Casting Feral Encounter doesn't require any targets. As you put the delayed triggered ability on the stack at the beginning of the next combat phase this turn, you choose the target creature you control and up to one target creature you don't control.",
+      "cards": [
+        "Feral Encounter"
+      ]
+    },
+    {
+      "text": "Damage dealt to a player causes that player to lose that much life.",
+      "cards": [
+        "Florian, Voldaren Scion"
+      ]
+    },
+    {
+      "text": "Florian's ability checks only how much life opponents lost during the turn, not by how much their life totals decreased compared to the start of the turn. For example, if an opponent lost 2 life and then gained 8 life before Florian's ability resolves, you'll look at the top two cards of your library.",
+      "cards": [
+        "Florian, Voldaren Scion"
+      ]
+    },
+    {
+      "text": "For a planeswalker, excess damage means damage in excess of the planeswalker's loyalty (the number of loyalty counters it has on it). For a battle, excess damage means damage in excess of the battle's defense (the number of defense counters it has on it).",
+      "cards": [
+        "Nahiri's Warcrafting"
+      ]
+    },
+    {
+      "text": "If an opponent loses life and subsequently loses the game before your postcombat main phase, Florian's last ability counts that loss of life.",
+      "cards": [
+        "Florian, Voldaren Scion"
+      ]
+    },
+    {
+      "text": "If an opponent loses life but Florian leaves the battlefield before your postcombat main phase begins, its last ability doesn't trigger.",
+      "cards": [
+        "Florian, Voldaren Scion"
+      ]
+    },
+    {
+      "text": "If multiple cards leave your graveyard at the same time, Advanced Reconstruction's level 2 ability will trigger only once.",
+      "cards": [
+        "Advanced Reconstruction"
+      ]
+    },
+    {
+      "text": "If there are fewer than three cards in your library, follow the instructions in the order given for any cards that are there. For example, if there are two cards in your library, you'll put one of them into your hand and one of them on the bottom of your library. You won't have the option to exile either of them.",
+      "cards": [
+        "Expressive Iteration"
+      ]
+    },
+    {
+      "text": "If you cast Feral Encounter and no combat phases occur later in that turn, the delayed triggered ability won't trigger.",
+      "cards": [
+        "Feral Encounter"
+      ]
+    },
+    {
+      "text": "If you choose to play the exiled card this turn, you must still pay all costs and follow all timing restrictions required by that card. If it's a land, you can't play it unless you have a land play available.",
+      "cards": [
+        "Expressive Iteration"
+      ]
+    },
+    {
+      "text": "If you don't play the card, it will remain exiled.",
+      "cards": [
+        "Nahiri's Warcrafting"
+      ]
+    },
+    {
+      "text": "If you don't play the exiled card, it remains exiled. It won't be available to be played on future turns.",
+      "cards": [
+        "Expressive Iteration"
+      ]
+    },
+    {
+      "text": "If you somehow have more than two main phases in a turn, each main phase after your first one is a postcombat main phase, and Florian's last ability triggers at the beginning of each of them.",
+      "cards": [
+        "Florian, Voldaren Scion"
+      ]
+    },
+    {
+      "text": "Playing the exiled card follows the normal rules for playing that card. You must pay its cost, and you must follow all applicable timing rules. For example, if it's a creature card, you can cast it by paying its mana cost only during your main phase while the stack is empty.",
+      "cards": [
+        "Nahiri's Warcrafting"
+      ]
+    },
+    {
+      "text": "To determine the total cost of a spell, start with the mana cost or alternative cost you're paying, add any cost increases, then apply any cost reductions (such as that of Advanced Reconstruction's level 3 ability). The mana value of the spell is determined by only its mana cost, no matter what the total cost to cast that spell was.",
+      "cards": [
+        "Advanced Reconstruction"
+      ]
+    },
+    {
+      "text": "Unless an effect allows you to play additional lands that turn, you can play an exiled land card only if you haven't played a land yet that turn.",
+      "cards": [
+        "Nahiri's Warcrafting"
+      ]
+    },
+    {
+      "text": "You get a postcombat main phase even if no creatures attacked during a turn. Florian's last ability will trigger.",
+      "cards": [
+        "Florian, Voldaren Scion"
+      ]
+    },
+    {
+      "text": "You must pay all costs and follow all timing rules for cards you play with Florian's last ability.",
+      "cards": [
+        "Florian, Voldaren Scion"
+      ]
+    }
+  ]
+}
