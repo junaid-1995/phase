@@ -11717,6 +11717,26 @@ mod tests {
         assert!(try_parse_each_source_deals_damage(text, &mut ParseContext::default()).is_none());
     }
 
+    /// CR 120.3: `has_itself_recipient` accepts "itself" only as the whole recipient
+    /// phrase, optionally followed by the " equal to …" amount tail. The positive
+    /// control is the printed predicate of Solar Blaze, Wave of Reckoning and The
+    /// Akroan War III ("deals damage to itself equal to its power."); those three are
+    /// the only printings of the group self-damage shape. The compound recipient
+    /// below is synthetic (nearest printing: Solar Blaze) and pins the Pattern 2 end
+    /// anchor: dropping `all_consuming` would let "itself and …" lower to a
+    /// per-source self hit. "its controller" is Rakdos Charm's printed recipient and
+    /// pins the sibling recipient grammar.
+    #[test]
+    fn has_itself_recipient_requires_the_whole_recipient_phrase() {
+        assert!(has_itself_recipient(
+            "deals damage to itself equal to its power."
+        ));
+        assert!(!has_itself_recipient(
+            "deals 1 damage to itself and each other creature."
+        ));
+        assert!(!has_itself_recipient("deals 1 damage to its controller."));
+    }
+
     #[test]
     fn each_enchantment_deals_to_its_controller_each_controller() {
         // Aura Barbs clause 1, exact text → EachController with amount 2.

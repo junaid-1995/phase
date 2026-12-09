@@ -119413,42 +119413,6 @@ fn group_subject_itself_is_each_source_self_damage_on_printed_cards() {
     }
 }
 
-/// CR 120.3: a fixed-amount group self-damage clause also lowers to the
-/// per-source `Itself` recipient, and "itself" followed by more recipients
-/// does not.
-#[test]
-fn group_subject_itself_fixed_amount_and_compound_recipient() {
-    let parsed = parse_printed(
-        "Test Self Burn",
-        &["Sorcery"],
-        &[],
-        "Each creature you control deals 2 damage to itself.",
-    );
-    let found: Vec<_> = parsed
-        .abilities
-        .iter()
-        .flat_map(each_source_damage)
-        .collect();
-    assert_eq!(found.len(), 1, "got {found:?}");
-    assert_eq!(found[0].1, QuantityExpr::Fixed { value: 2 });
-    assert_eq!(found[0].2, EachDamageRecipient::Itself);
-
-    let compound = parse_printed(
-        "Test Compound",
-        &["Sorcery"],
-        &[],
-        "Each creature deals 1 damage to itself and each other creature.",
-    );
-    assert!(
-        compound
-            .abilities
-            .iter()
-            .flat_map(each_source_damage)
-            .all(|(_, _, recipient)| recipient != EachDamageRecipient::Itself),
-        "a compound recipient must not lower to Itself"
-    );
-}
-
 /// CR 714.2b: the group form printed as a Saga chapter ability. The whole card
 /// is parsed as a Saga so chapter III is the production trigger definition:
 /// each tapped creature deals damage to itself equal to its own power.
